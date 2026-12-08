@@ -1,0 +1,878 @@
+Mono path[0] = '/home/diouf/Jeux/unity/PingPong_2A_IA-main/pingpong_ia_unity/Build/Linux/PingPongIA_Data/Managed'
+Mono config path = '/home/diouf/Jeux/unity/PingPong_2A_IA-main/pingpong_ia_unity/Build/Linux/PingPongIA_Data/MonoBleedingEdge/etc'
+Preloaded 'lib_burst_generated.so'
+[Physics::Module] Initialized MultithreadedJobDispatcher with 3 workers.
+Initialize engine version: 2022.3.12f1 (4fe6e059c7ef)
+[Subsystems] Discovering subsystems at path /home/diouf/Jeux/unity/PingPong_2A_IA-main/pingpong_ia_unity/Build/Linux/PingPongIA_Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; threaded=0; jobified=0
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.574 seconds
+- Finished resetting the current domain, in  0.011 seconds
+ERROR: Shader Hidden/Universal Render Pipeline/Blit shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/CopyDepth shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/Sampling shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/LutBuilderLdr shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/LutBuilderHdr shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/UberPost shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/Debug/DebugReplacement shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal/HDRDebugView shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/FallbackError' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+ERROR: Shader Hidden/Universal Render Pipeline/FallbackError shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/FallbackError' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/StencilDeferred' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Hidden/Universal Render Pipeline/StencilDeferred' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+ERROR: Shader Hidden/Universal Render Pipeline/CameraMotionVectors shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/ObjectMotionVectors shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/LensFlareDataDriven shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/ScreenSpaceAmbientOcclusion shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/Stop NaN shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/GaussianDepthOfField shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/BokehDepthOfField shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/CameraMotionBlur shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/PaniniProjection shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/Bloom shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/TemporalAA shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/Scaling Setup shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Hidden/Universal Render Pipeline/FinalPost shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Sprites/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+ERROR: Shader Sprites/Mask shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+UnloadTime: 2.891782 ms
+ENTRAINEMENT profil=prudente points=600000
+ENTRAINEMENT 1000 pts, 0 s : services 3.5 %, touchées 13.9 %, dans la table 20.0 %, échange 0.01, volées 3.8 % des points
+ENTRAINEMENT 2000 pts, 1 s : services 7.4 %, touchées 8.0 %, dans la table 0.0 %, échange 0.01, volées 3.4 % des points
+ENTRAINEMENT 3000 pts, 1 s : services 8.3 %, touchées 5.9 %, dans la table 0.0 %, échange 0.01, volées 2.0 % des points
+ENTRAINEMENT 4000 pts, 2 s : services 11.2 %, touchées 6.0 %, dans la table 42.9 %, échange 0.01, volées 3.7 % des points
+ENTRAINEMENT 5000 pts, 2 s : services 11.7 %, touchées 13.9 %, dans la table 23.5 %, échange 0.02, volées 2.0 % des points
+ENTRAINEMENT 6000 pts, 2 s : services 13.2 %, touchées 14.6 %, dans la table 20.0 %, échange 0.02, volées 1.7 % des points
+ENTRAINEMENT 7000 pts, 3 s : services 12.8 %, touchées 12.8 %, dans la table 17.6 %, échange 0.02, volées 3.0 % des points
+ENTRAINEMENT 8000 pts, 3 s : services 14.6 %, touchées 7.3 %, dans la table 18.2 %, échange 0.01, volées 1.5 % des points
+ENTRAINEMENT 9000 pts, 4 s : services 15.3 %, touchées 5.8 %, dans la table 11.1 %, échange 0.01, volées 2.5 % des points
+ENTRAINEMENT 10000 pts, 4 s : services 15.0 %, touchées 6.0 %, dans la table 0.0 %, échange 0.01, volées 2.1 % des points
+ENTRAINEMENT 11000 pts, 5 s : services 20.5 %, touchées 13.7 %, dans la table 17.2 %, échange 0.03, volées 2.1 % des points
+ENTRAINEMENT 12000 pts, 5 s : services 22.1 %, touchées 15.5 %, dans la table 22.2 %, échange 0.04, volées 1.6 % des points
+ENTRAINEMENT 13000 pts, 5 s : services 21.3 %, touchées 26.6 %, dans la table 34.9 %, échange 0.06, volées 1.8 % des points
+ENTRAINEMENT 14000 pts, 6 s : services 20.7 %, touchées 14.8 %, dans la table 21.9 %, échange 0.03, volées 2.0 % des points
+ENTRAINEMENT 15000 pts, 6 s : services 24.3 %, touchées 15.2 %, dans la table 25.6 %, échange 0.04, volées 1.9 % des points
+ENTRAINEMENT 16000 pts, 7 s : services 24.8 %, touchées 13.2 %, dans la table 23.5 %, échange 0.03, volées 1.6 % des points
+ENTRAINEMENT 17000 pts, 7 s : services 27.9 %, touchées 13.8 %, dans la table 20.0 %, échange 0.04, volées 2.4 % des points
+ENTRAINEMENT 18000 pts, 7 s : services 28.1 %, touchées 27.9 %, dans la table 25.9 %, échange 0.09, volées 2.5 % des points
+ENTRAINEMENT 19000 pts, 8 s : services 29.3 %, touchées 31.4 %, dans la table 26.5 %, échange 0.10, volées 1.6 % des points
+ENTRAINEMENT 20000 pts, 8 s : services 28.9 %, touchées 31.3 %, dans la table 30.7 %, échange 0.10, volées 2.8 % des points
+ENTRAINEMENT 21000 pts, 9 s : services 30.4 %, touchées 28.9 %, dans la table 26.0 %, échange 0.10, volées 2.9 % des points
+ENTRAINEMENT 22000 pts, 9 s : services 28.8 %, touchées 19.8 %, dans la table 21.7 %, échange 0.06, volées 4.1 % des points
+ENTRAINEMENT 23000 pts, 9 s : services 31.7 %, touchées 23.7 %, dans la table 21.3 %, échange 0.08, volées 3.5 % des points
+ENTRAINEMENT 24000 pts, 10 s : services 34.2 %, touchées 35.8 %, dans la table 32.9 %, échange 0.14, volées 1.6 % des points
+ENTRAINEMENT 25000 pts, 10 s : services 34.9 %, touchées 32.8 %, dans la table 31.8 %, échange 0.13, volées 2.7 % des points
+ENTRAINEMENT 26000 pts, 11 s : services 36.2 %, touchées 25.3 %, dans la table 32.7 %, échange 0.10, volées 3.9 % des points
+ENTRAINEMENT 27000 pts, 11 s : services 37.9 %, touchées 36.0 %, dans la table 37.5 %, échange 0.16, volées 2.3 % des points
+ENTRAINEMENT 28000 pts, 11 s : services 36.6 %, touchées 36.6 %, dans la table 30.3 %, échange 0.15, volées 3.7 % des points
+ENTRAINEMENT 29000 pts, 12 s : services 37.7 %, touchées 30.0 %, dans la table 28.6 %, échange 0.13, volées 2.1 % des points
+ENTRAINEMENT 30000 pts, 12 s : services 40.7 %, touchées 49.0 %, dans la table 30.5 %, échange 0.24, volées 3.3 % des points
+ENTRAINEMENT 31000 pts, 13 s : services 41.4 %, touchées 40.9 %, dans la table 35.2 %, échange 0.20, volées 3.7 % des points
+ENTRAINEMENT 32000 pts, 13 s : services 37.9 %, touchées 42.2 %, dans la table 30.6 %, échange 0.19, volées 2.2 % des points
+ENTRAINEMENT 33000 pts, 13 s : services 44.0 %, touchées 41.5 %, dans la table 35.5 %, échange 0.22, volées 2.2 % des points
+ENTRAINEMENT 34000 pts, 14 s : services 44.7 %, touchées 48.2 %, dans la table 35.1 %, échange 0.26, volées 2.8 % des points
+ENTRAINEMENT 35000 pts, 14 s : services 44.5 %, touchées 46.7 %, dans la table 42.7 %, échange 0.26, volées 2.7 % des points
+ENTRAINEMENT 36000 pts, 15 s : services 42.2 %, touchées 37.0 %, dans la table 43.2 %, échange 0.19, volées 3.5 % des points
+ENTRAINEMENT 37000 pts, 15 s : services 42.7 %, touchées 42.0 %, dans la table 37.9 %, échange 0.21, volées 4.9 % des points
+ENTRAINEMENT 38000 pts, 16 s : services 47.7 %, touchées 50.4 %, dans la table 38.9 %, échange 0.30, volées 2.9 % des points
+ENTRAINEMENT 39000 pts, 16 s : services 47.3 %, touchées 48.1 %, dans la table 44.6 %, échange 0.30, volées 2.2 % des points
+ENTRAINEMENT 40000 pts, 16 s : services 47.1 %, touchées 53.7 %, dans la table 44.5 %, échange 0.34, volées 3.5 % des points
+ENTRAINEMENT 41000 pts, 17 s : services 47.4 %, touchées 50.4 %, dans la table 44.4 %, échange 0.32, volées 3.2 % des points
+ENTRAINEMENT 42000 pts, 17 s : services 51.4 %, touchées 50.4 %, dans la table 44.0 %, échange 0.34, volées 2.9 % des points
+ENTRAINEMENT 43000 pts, 18 s : services 50.4 %, touchées 58.7 %, dans la table 43.8 %, échange 0.40, volées 3.2 % des points
+ENTRAINEMENT 44000 pts, 18 s : services 52.8 %, touchées 57.2 %, dans la table 42.4 %, échange 0.40, volées 3.5 % des points
+ENTRAINEMENT 45000 pts, 19 s : services 54.3 %, touchées 58.9 %, dans la table 48.3 %, échange 0.45, volées 2.8 % des points
+ENTRAINEMENT 46000 pts, 19 s : services 49.7 %, touchées 46.5 %, dans la table 44.5 %, échange 0.30, volées 4.0 % des points
+ENTRAINEMENT 47000 pts, 20 s : services 51.7 %, touchées 55.4 %, dans la table 47.7 %, échange 0.39, volées 5.1 % des points
+ENTRAINEMENT 48000 pts, 20 s : services 56.3 %, touchées 57.8 %, dans la table 47.4 %, échange 0.45, volées 4.5 % des points
+ENTRAINEMENT 49000 pts, 21 s : services 51.2 %, touchées 55.9 %, dans la table 47.6 %, échange 0.40, volées 4.7 % des points
+ENTRAINEMENT 50000 pts, 21 s : services 49.4 %, touchées 55.1 %, dans la table 50.8 %, échange 0.39, volées 7.9 % des points
+ENTRAINEMENT 51000 pts, 22 s : services 54.6 %, touchées 57.7 %, dans la table 50.4 %, échange 0.45, volées 5.6 % des points
+ENTRAINEMENT 52000 pts, 22 s : services 54.6 %, touchées 58.6 %, dans la table 43.6 %, échange 0.44, volées 5.6 % des points
+ENTRAINEMENT 53000 pts, 23 s : services 59.9 %, touchées 60.3 %, dans la table 51.3 %, échange 0.53, volées 5.7 % des points
+ENTRAINEMENT 54000 pts, 23 s : services 53.5 %, touchées 56.5 %, dans la table 51.6 %, échange 0.44, volées 5.7 % des points
+ENTRAINEMENT 55000 pts, 24 s : services 53.4 %, touchées 61.2 %, dans la table 52.7 %, échange 0.49, volées 7.0 % des points
+ENTRAINEMENT 56000 pts, 25 s : services 58.4 %, touchées 65.3 %, dans la table 54.0 %, échange 0.59, volées 5.4 % des points
+ENTRAINEMENT 57000 pts, 25 s : services 58.2 %, touchées 59.9 %, dans la table 50.8 %, échange 0.51, volées 5.7 % des points
+ENTRAINEMENT 58000 pts, 26 s : services 60.0 %, touchées 56.8 %, dans la table 57.4 %, échange 0.52, volées 3.7 % des points
+ENTRAINEMENT 59000 pts, 26 s : services 61.1 %, touchées 62.6 %, dans la table 47.7 %, échange 0.55, volées 4.8 % des points
+ENTRAINEMENT 60000 pts, 27 s : services 56.9 %, touchées 58.6 %, dans la table 49.6 %, échange 0.48, volées 6.2 % des points
+ENTRAINEMENT 61000 pts, 28 s : services 61.0 %, touchées 61.3 %, dans la table 48.4 %, échange 0.55, volées 7.3 % des points
+ENTRAINEMENT 62000 pts, 28 s : services 63.7 %, touchées 62.2 %, dans la table 54.3 %, échange 0.61, volées 4.7 % des points
+ENTRAINEMENT 63000 pts, 29 s : services 62.7 %, touchées 61.7 %, dans la table 58.2 %, échange 0.61, volées 6.0 % des points
+ENTRAINEMENT 64000 pts, 30 s : services 60.5 %, touchées 61.0 %, dans la table 56.3 %, échange 0.57, volées 6.6 % des points
+ENTRAINEMENT 65000 pts, 30 s : services 59.1 %, touchées 62.2 %, dans la table 54.2 %, échange 0.58, volées 5.9 % des points
+ENTRAINEMENT 66000 pts, 31 s : services 65.8 %, touchées 66.3 %, dans la table 59.8 %, échange 0.73, volées 4.4 % des points
+ENTRAINEMENT 67000 pts, 32 s : services 64.9 %, touchées 65.3 %, dans la table 57.5 %, échange 0.69, volées 5.3 % des points
+ENTRAINEMENT 68000 pts, 32 s : services 69.0 %, touchées 64.7 %, dans la table 57.9 %, échange 0.73, volées 6.0 % des points
+ENTRAINEMENT 69000 pts, 33 s : services 64.8 %, touchées 64.9 %, dans la table 61.5 %, échange 0.71, volées 4.8 % des points
+ENTRAINEMENT 70000 pts, 34 s : services 66.9 %, touchées 63.7 %, dans la table 61.1 %, échange 0.71, volées 5.2 % des points
+ENTRAINEMENT 71000 pts, 34 s : services 70.9 %, touchées 69.3 %, dans la table 60.4 %, échange 0.86, volées 6.2 % des points
+ENTRAINEMENT 72000 pts, 35 s : services 68.8 %, touchées 68.1 %, dans la table 55.9 %, échange 0.77, volées 7.7 % des points
+ENTRAINEMENT 73000 pts, 36 s : services 63.1 %, touchées 61.7 %, dans la table 57.8 %, échange 0.63, volées 6.1 % des points
+ENTRAINEMENT 74000 pts, 36 s : services 62.1 %, touchées 60.4 %, dans la table 58.9 %, échange 0.61, volées 3.8 % des points
+ENTRAINEMENT 75000 pts, 37 s : services 68.7 %, touchées 64.8 %, dans la table 58.6 %, échange 0.74, volées 5.0 % des points
+ENTRAINEMENT 76000 pts, 38 s : services 66.6 %, touchées 72.9 %, dans la table 56.6 %, échange 0.85, volées 8.0 % des points
+ENTRAINEMENT 77000 pts, 38 s : services 72.0 %, touchées 69.1 %, dans la table 64.4 %, échange 0.91, volées 4.1 % des points
+ENTRAINEMENT 78000 pts, 39 s : services 73.0 %, touchées 71.4 %, dans la table 61.2 %, échange 0.93, volées 5.8 % des points
+ENTRAINEMENT 79000 pts, 40 s : services 72.3 %, touchées 71.9 %, dans la table 58.9 %, échange 0.90, volées 5.2 % des points
+ENTRAINEMENT 80000 pts, 40 s : services 71.3 %, touchées 70.0 %, dans la table 61.0 %, échange 0.88, volées 5.7 % des points
+ENTRAINEMENT 81000 pts, 41 s : services 71.4 %, touchées 69.0 %, dans la table 59.0 %, échange 0.84, volées 5.9 % des points
+ENTRAINEMENT 82000 pts, 42 s : services 75.9 %, touchées 67.4 %, dans la table 62.7 %, échange 0.89, volées 4.7 % des points
+ENTRAINEMENT 83000 pts, 42 s : services 76.4 %, touchées 68.6 %, dans la table 62.2 %, échange 0.92, volées 5.6 % des points
+ENTRAINEMENT 84000 pts, 43 s : services 72.7 %, touchées 69.0 %, dans la table 64.5 %, échange 0.92, volées 7.2 % des points
+ENTRAINEMENT 85000 pts, 44 s : services 72.2 %, touchées 69.1 %, dans la table 63.8 %, échange 0.92, volées 5.9 % des points
+ENTRAINEMENT 86000 pts, 45 s : services 75.1 %, touchées 69.5 %, dans la table 62.1 %, échange 0.93, volées 4.3 % des points
+ENTRAINEMENT 87000 pts, 45 s : services 78.6 %, touchées 71.6 %, dans la table 63.5 %, échange 1.04, volées 4.5 % des points
+ENTRAINEMENT 88000 pts, 46 s : services 74.6 %, touchées 68.3 %, dans la table 64.4 %, échange 0.92, volées 6.1 % des points
+ENTRAINEMENT 89000 pts, 47 s : services 72.6 %, touchées 69.1 %, dans la table 63.6 %, échange 0.91, volées 8.7 % des points
+ENTRAINEMENT 90000 pts, 47 s : services 70.3 %, touchées 69.2 %, dans la table 65.6 %, échange 0.91, volées 7.9 % des points
+ENTRAINEMENT 91000 pts, 48 s : services 75.8 %, touchées 72.8 %, dans la table 63.2 %, échange 1.03, volées 6.1 % des points
+ENTRAINEMENT 92000 pts, 49 s : services 76.0 %, touchées 65.5 %, dans la table 63.9 %, échange 0.87, volées 7.7 % des points
+ENTRAINEMENT 93000 pts, 49 s : services 78.9 %, touchées 74.8 %, dans la table 66.0 %, échange 1.18, volées 6.9 % des points
+ENTRAINEMENT 94000 pts, 50 s : services 77.6 %, touchées 71.0 %, dans la table 64.1 %, échange 1.03, volées 7.5 % des points
+ENTRAINEMENT 95000 pts, 51 s : services 75.6 %, touchées 69.7 %, dans la table 65.7 %, échange 1.00, volées 7.0 % des points
+ENTRAINEMENT 96000 pts, 51 s : services 77.6 %, touchées 69.2 %, dans la table 62.6 %, échange 0.96, volées 7.7 % des points
+ENTRAINEMENT 97000 pts, 52 s : services 79.8 %, touchées 74.3 %, dans la table 63.0 %, échange 1.13, volées 8.7 % des points
+ENTRAINEMENT 98000 pts, 53 s : services 74.3 %, touchées 65.4 %, dans la table 67.7 %, échange 0.90, volées 6.7 % des points
+ENTRAINEMENT 99000 pts, 54 s : services 80.1 %, touchées 77.2 %, dans la table 68.5 %, échange 1.32, volées 4.8 % des points
+ENTRAINEMENT 100000 pts, 55 s : services 82.1 %, touchées 77.9 %, dans la table 73.0 %, échange 1.49, volées 5.2 % des points
+ENTRAINEMENT 101000 pts, 55 s : services 80.9 %, touchées 72.8 %, dans la table 62.8 %, échange 1.10, volées 7.6 % des points
+ENTRAINEMENT 102000 pts, 56 s : services 80.3 %, touchées 72.0 %, dans la table 68.3 %, échange 1.14, volées 6.1 % des points
+ENTRAINEMENT 103000 pts, 57 s : services 78.5 %, touchées 71.2 %, dans la table 67.0 %, échange 1.09, volées 6.1 % des points
+ENTRAINEMENT 104000 pts, 58 s : services 79.3 %, touchées 73.5 %, dans la table 72.4 %, échange 1.26, volées 5.5 % des points
+ENTRAINEMENT 105000 pts, 58 s : services 75.1 %, touchées 67.0 %, dans la table 63.3 %, échange 0.92, volées 7.3 % des points
+ENTRAINEMENT 106000 pts, 59 s : services 82.2 %, touchées 67.6 %, dans la table 65.4 %, échange 1.02, volées 5.7 % des points
+ENTRAINEMENT 107000 pts, 60 s : services 81.3 %, touchées 70.8 %, dans la table 68.5 %, échange 1.14, volées 3.7 % des points
+ENTRAINEMENT 108000 pts, 60 s : services 79.6 %, touchées 70.1 %, dans la table 66.9 %, échange 1.07, volées 5.7 % des points
+ENTRAINEMENT 109000 pts, 61 s : services 79.3 %, touchées 71.4 %, dans la table 69.0 %, échange 1.13, volées 5.1 % des points
+ENTRAINEMENT 110000 pts, 62 s : services 82.8 %, touchées 72.0 %, dans la table 68.2 %, échange 1.18, volées 5.8 % des points
+ENTRAINEMENT 111000 pts, 62 s : services 83.0 %, touchées 67.9 %, dans la table 69.2 %, échange 1.07, volées 4.1 % des points
+ENTRAINEMENT 112000 pts, 63 s : services 78.9 %, touchées 64.0 %, dans la table 68.5 %, échange 0.92, volées 4.0 % des points
+ENTRAINEMENT 113000 pts, 64 s : services 78.6 %, touchées 67.9 %, dans la table 65.1 %, échange 0.98, volées 5.0 % des points
+ENTRAINEMENT 114000 pts, 64 s : services 76.4 %, touchées 68.2 %, dans la table 67.5 %, échange 0.97, volées 7.4 % des points
+ENTRAINEMENT 115000 pts, 65 s : services 81.1 %, touchées 66.0 %, dans la table 68.1 %, échange 0.99, volées 5.3 % des points
+ENTRAINEMENT 116000 pts, 66 s : services 75.7 %, touchées 62.6 %, dans la table 69.3 %, échange 0.88, volées 7.4 % des points
+ENTRAINEMENT 117000 pts, 66 s : services 84.2 %, touchées 73.7 %, dans la table 73.5 %, échange 1.36, volées 6.3 % des points
+ENTRAINEMENT 118000 pts, 67 s : services 85.4 %, touchées 75.6 %, dans la table 71.7 %, échange 1.42, volées 7.5 % des points
+ENTRAINEMENT 119000 pts, 68 s : services 82.3 %, touchées 64.8 %, dans la table 65.6 %, échange 0.97, volées 7.9 % des points
+ENTRAINEMENT 120000 pts, 68 s : services 83.4 %, touchées 61.5 %, dans la table 66.7 %, échange 0.88, volées 6.0 % des points
+ENTRAINEMENT 121000 pts, 69 s : services 86.7 %, touchées 68.5 %, dans la table 70.1 %, échange 1.14, volées 4.0 % des points
+ENTRAINEMENT 122000 pts, 70 s : services 86.8 %, touchées 67.9 %, dans la table 71.2 %, échange 1.14, volées 5.5 % des points
+ENTRAINEMENT 123000 pts, 70 s : services 88.5 %, touchées 71.6 %, dans la table 73.6 %, échange 1.34, volées 4.3 % des points
+ENTRAINEMENT 124000 pts, 71 s : services 86.8 %, touchées 70.4 %, dans la table 69.3 %, échange 1.20, volées 4.7 % des points
+ENTRAINEMENT 125000 pts, 72 s : services 86.9 %, touchées 66.7 %, dans la table 66.1 %, échange 1.04, volées 5.8 % des points
+ENTRAINEMENT 126000 pts, 72 s : services 82.0 %, touchées 64.9 %, dans la table 68.3 %, échange 0.98, volées 5.5 % des points
+ENTRAINEMENT 127000 pts, 73 s : services 81.8 %, touchées 68.2 %, dans la table 66.7 %, échange 1.07, volées 7.5 % des points
+ENTRAINEMENT 128000 pts, 74 s : services 81.6 %, touchées 64.1 %, dans la table 71.0 %, échange 0.98, volées 3.5 % des points
+ENTRAINEMENT 129000 pts, 74 s : services 87.2 %, touchées 71.1 %, dans la table 64.2 %, échange 1.15, volées 5.7 % des points
+ENTRAINEMENT 130000 pts, 75 s : services 87.2 %, touchées 71.2 %, dans la table 68.8 %, échange 1.22, volées 3.4 % des points
+ENTRAINEMENT 131000 pts, 76 s : services 86.5 %, touchées 71.8 %, dans la table 70.1 %, échange 1.25, volées 4.8 % des points
+ENTRAINEMENT 132000 pts, 77 s : services 85.9 %, touchées 68.4 %, dans la table 70.0 %, échange 1.14, volées 4.1 % des points
+ENTRAINEMENT 133000 pts, 77 s : services 81.3 %, touchées 65.6 %, dans la table 72.8 %, échange 1.05, volées 6.4 % des points
+ENTRAINEMENT 134000 pts, 78 s : services 89.5 %, touchées 70.3 %, dans la table 75.7 %, échange 1.35, volées 4.5 % des points
+ENTRAINEMENT 135000 pts, 79 s : services 88.4 %, touchées 67.9 %, dans la table 72.8 %, échange 1.20, volées 3.8 % des points
+ENTRAINEMENT 136000 pts, 79 s : services 90.3 %, touchées 67.7 %, dans la table 71.8 %, échange 1.19, volées 2.9 % des points
+ENTRAINEMENT 137000 pts, 80 s : services 87.7 %, touchées 67.0 %, dans la table 66.8 %, échange 1.07, volées 4.0 % des points
+ENTRAINEMENT 138000 pts, 81 s : services 75.8 %, touchées 62.8 %, dans la table 69.7 %, échange 0.88, volées 6.5 % des points
+ENTRAINEMENT 139000 pts, 81 s : services 87.4 %, touchées 63.6 %, dans la table 70.4 %, échange 1.02, volées 5.0 % des points
+ENTRAINEMENT 140000 pts, 82 s : services 80.6 %, touchées 62.6 %, dans la table 72.4 %, échange 0.96, volées 6.6 % des points
+ENTRAINEMENT 141000 pts, 83 s : services 91.6 %, touchées 69.4 %, dans la table 72.3 %, échange 1.28, volées 3.3 % des points
+ENTRAINEMENT 142000 pts, 84 s : services 91.5 %, touchées 69.2 %, dans la table 71.8 %, échange 1.26, volées 3.1 % des points
+ENTRAINEMENT 143000 pts, 84 s : services 91.4 %, touchées 68.9 %, dans la table 76.6 %, échange 1.34, volées 3.9 % des points
+ENTRAINEMENT 144000 pts, 85 s : services 90.4 %, touchées 69.0 %, dans la table 71.4 %, échange 1.24, volées 4.1 % des points
+ENTRAINEMENT 145000 pts, 86 s : services 92.2 %, touchées 71.9 %, dans la table 74.1 %, échange 1.42, volées 5.5 % des points
+ENTRAINEMENT 146000 pts, 87 s : services 89.0 %, touchées 68.9 %, dans la table 67.5 %, échange 1.16, volées 4.5 % des points
+ENTRAINEMENT 147000 pts, 87 s : services 85.2 %, touchées 71.6 %, dans la table 72.7 %, échange 1.33, volées 4.3 % des points
+ENTRAINEMENT 148000 pts, 88 s : services 88.2 %, touchées 67.9 %, dans la table 73.9 %, échange 1.21, volées 4.3 % des points
+ENTRAINEMENT 149000 pts, 89 s : services 88.1 %, touchées 70.9 %, dans la table 70.2 %, échange 1.27, volées 5.1 % des points
+ENTRAINEMENT 150000 pts, 90 s : services 87.9 %, touchées 73.0 %, dans la table 72.8 %, échange 1.42, volées 6.8 % des points
+ENTRAINEMENT 151000 pts, 91 s : services 84.9 %, touchées 69.8 %, dans la table 72.4 %, échange 1.26, volées 7.1 % des points
+ENTRAINEMENT 152000 pts, 91 s : services 84.8 %, touchées 74.2 %, dans la table 74.9 %, échange 1.49, volées 6.5 % des points
+ENTRAINEMENT 153000 pts, 92 s : services 93.1 %, touchées 74.8 %, dans la table 72.8 %, échange 1.53, volées 3.2 % des points
+ENTRAINEMENT 154000 pts, 93 s : services 88.2 %, touchées 67.1 %, dans la table 70.8 %, échange 1.15, volées 6.3 % des points
+ENTRAINEMENT 155000 pts, 94 s : services 92.3 %, touchées 65.8 %, dans la table 73.2 %, échange 1.17, volées 3.2 % des points
+ENTRAINEMENT 156000 pts, 94 s : services 83.7 %, touchées 68.0 %, dans la table 71.8 %, échange 1.16, volées 2.4 % des points
+ENTRAINEMENT 157000 pts, 95 s : services 91.6 %, touchées 68.1 %, dans la table 70.9 %, échange 1.22, volées 4.3 % des points
+ENTRAINEMENT 158000 pts, 96 s : services 93.7 %, touchées 71.3 %, dans la table 74.9 %, échange 1.43, volées 5.6 % des points
+ENTRAINEMENT 159000 pts, 96 s : services 92.7 %, touchées 75.6 %, dans la table 75.7 %, échange 1.64, volées 7.0 % des points
+ENTRAINEMENT 160000 pts, 97 s : services 92.3 %, touchées 73.9 %, dans la table 76.5 %, échange 1.57, volées 4.9 % des points
+ENTRAINEMENT 161000 pts, 98 s : services 92.9 %, touchées 70.1 %, dans la table 77.4 %, échange 1.42, volées 5.4 % des points
+ENTRAINEMENT 162000 pts, 99 s : services 92.8 %, touchées 70.9 %, dans la table 71.2 %, échange 1.34, volées 4.5 % des points
+ENTRAINEMENT 163000 pts, 100 s : services 93.4 %, touchées 71.8 %, dans la table 73.2 %, échange 1.42, volées 4.7 % des points
+ENTRAINEMENT 164000 pts, 100 s : services 92.2 %, touchées 72.7 %, dans la table 74.8 %, échange 1.48, volées 3.3 % des points
+ENTRAINEMENT 165000 pts, 101 s : services 92.4 %, touchées 72.7 %, dans la table 74.8 %, échange 1.49, volées 5.3 % des points
+ENTRAINEMENT 166000 pts, 102 s : services 94.1 %, touchées 74.2 %, dans la table 72.3 %, échange 1.51, volées 3.5 % des points
+ENTRAINEMENT 167000 pts, 103 s : services 93.2 %, touchées 71.6 %, dans la table 72.9 %, échange 1.40, volées 2.2 % des points
+ENTRAINEMENT 168000 pts, 103 s : services 94.0 %, touchées 74.0 %, dans la table 71.1 %, échange 1.47, volées 2.4 % des points
+ENTRAINEMENT 169000 pts, 104 s : services 94.6 %, touchées 71.2 %, dans la table 75.7 %, échange 1.47, volées 2.5 % des points
+ENTRAINEMENT 170000 pts, 105 s : services 93.4 %, touchées 72.4 %, dans la table 77.4 %, échange 1.55, volées 3.7 % des points
+ENTRAINEMENT 171000 pts, 106 s : services 92.9 %, touchées 76.7 %, dans la table 76.4 %, échange 1.72, volées 5.3 % des points
+ENTRAINEMENT 172000 pts, 106 s : services 93.5 %, touchées 70.3 %, dans la table 78.2 %, échange 1.46, volées 3.0 % des points
+ENTRAINEMENT 173000 pts, 107 s : services 94.7 %, touchées 68.4 %, dans la table 78.2 %, échange 1.40, volées 4.0 % des points
+ENTRAINEMENT 174000 pts, 108 s : services 92.0 %, touchées 68.7 %, dans la table 69.8 %, échange 1.24, volées 4.8 % des points
+ENTRAINEMENT 175000 pts, 109 s : services 93.0 %, touchées 72.8 %, dans la table 75.7 %, échange 1.51, volées 3.2 % des points
+ENTRAINEMENT 176000 pts, 109 s : services 94.9 %, touchées 62.6 %, dans la table 73.6 %, échange 1.10, volées 3.7 % des points
+ENTRAINEMENT 177000 pts, 110 s : services 95.3 %, touchées 70.2 %, dans la table 75.2 %, échange 1.42, volées 5.4 % des points
+ENTRAINEMENT 178000 pts, 111 s : services 94.2 %, touchées 74.6 %, dans la table 76.5 %, échange 1.64, volées 4.4 % des points
+ENTRAINEMENT 179000 pts, 112 s : services 91.3 %, touchées 69.7 %, dans la table 80.9 %, échange 1.50, volées 4.4 % des points
+ENTRAINEMENT 180000 pts, 113 s : services 89.7 %, touchées 72.3 %, dans la table 77.2 %, échange 1.53, volées 3.1 % des points
+ENTRAINEMENT 181000 pts, 114 s : services 87.4 %, touchées 67.1 %, dans la table 71.3 %, échange 1.19, volées 1.7 % des points
+ENTRAINEMENT 182000 pts, 114 s : services 92.5 %, touchées 67.7 %, dans la table 69.4 %, échange 1.20, volées 4.2 % des points
+ENTRAINEMENT 183000 pts, 115 s : services 95.3 %, touchées 76.2 %, dans la table 70.6 %, échange 1.58, volées 3.6 % des points
+ENTRAINEMENT 184000 pts, 116 s : services 94.6 %, touchées 73.8 %, dans la table 79.0 %, échange 1.68, volées 3.7 % des points
+ENTRAINEMENT 185000 pts, 117 s : services 95.1 %, touchées 75.1 %, dans la table 79.6 %, échange 1.78, volées 3.7 % des points
+ENTRAINEMENT 186000 pts, 118 s : services 90.0 %, touchées 70.6 %, dans la table 74.7 %, échange 1.39, volées 5.0 % des points
+ENTRAINEMENT 187000 pts, 118 s : services 89.7 %, touchées 72.1 %, dans la table 74.2 %, échange 1.44, volées 6.5 % des points
+ENTRAINEMENT 188000 pts, 119 s : services 95.3 %, touchées 73.2 %, dans la table 74.4 %, échange 1.53, volées 4.1 % des points
+ENTRAINEMENT 189000 pts, 120 s : services 94.9 %, touchées 71.6 %, dans la table 79.0 %, échange 1.56, volées 2.8 % des points
+ENTRAINEMENT 190000 pts, 121 s : services 96.9 %, touchées 74.4 %, dans la table 77.0 %, échange 1.69, volées 4.1 % des points
+ENTRAINEMENT 191000 pts, 122 s : services 95.5 %, touchées 77.4 %, dans la table 78.6 %, échange 1.89, volées 6.3 % des points
+ENTRAINEMENT 192000 pts, 122 s : services 96.3 %, touchées 75.1 %, dans la table 81.5 %, échange 1.87, volées 4.3 % des points
+ENTRAINEMENT 193000 pts, 123 s : services 92.0 %, touchées 72.4 %, dans la table 74.5 %, échange 1.48, volées 8.9 % des points
+ENTRAINEMENT 194000 pts, 124 s : services 90.5 %, touchées 71.0 %, dans la table 74.9 %, échange 1.42, volées 6.7 % des points
+ENTRAINEMENT 195000 pts, 125 s : services 93.9 %, touchées 75.5 %, dans la table 82.1 %, échange 1.90, volées 5.6 % des points
+ENTRAINEMENT 196000 pts, 126 s : services 96.4 %, touchées 79.8 %, dans la table 84.9 %, échange 2.38, volées 3.8 % des points
+ENTRAINEMENT 197000 pts, 127 s : services 96.2 %, touchées 79.4 %, dans la table 85.0 %, échange 2.35, volées 4.1 % des points
+ENTRAINEMENT 198000 pts, 128 s : services 91.1 %, touchées 67.6 %, dans la table 75.0 %, échange 1.28, volées 4.5 % des points
+ENTRAINEMENT 199000 pts, 128 s : services 96.0 %, touchées 70.6 %, dans la table 80.3 %, échange 1.57, volées 3.0 % des points
+ENTRAINEMENT 200000 pts, 129 s : services 95.7 %, touchées 76.7 %, dans la table 77.8 %, échange 1.83, volées 3.0 % des points
+ENTRAINEMENT 201000 pts, 130 s : services 96.6 %, touchées 75.0 %, dans la table 78.7 %, échange 1.77, volées 1.8 % des points
+ENTRAINEMENT 202000 pts, 131 s : services 97.7 %, touchées 76.1 %, dans la table 77.0 %, échange 1.79, volées 3.7 % des points
+ENTRAINEMENT 203000 pts, 132 s : services 95.5 %, touchées 75.1 %, dans la table 80.2 %, échange 1.81, volées 2.3 % des points
+ENTRAINEMENT 204000 pts, 133 s : services 97.1 %, touchées 75.6 %, dans la table 78.9 %, échange 1.82, volées 3.8 % des points
+ENTRAINEMENT 205000 pts, 133 s : services 97.9 %, touchées 76.7 %, dans la table 75.3 %, échange 1.78, volées 6.6 % des points
+ENTRAINEMENT 206000 pts, 134 s : services 96.9 %, touchées 79.5 %, dans la table 77.7 %, échange 2.02, volées 3.7 % des points
+ENTRAINEMENT 207000 pts, 135 s : services 96.4 %, touchées 75.1 %, dans la table 80.2 %, échange 1.82, volées 3.9 % des points
+ENTRAINEMENT 208000 pts, 136 s : services 97.1 %, touchées 76.1 %, dans la table 82.0 %, échange 1.97, volées 3.3 % des points
+ENTRAINEMENT 209000 pts, 137 s : services 97.0 %, touchées 74.4 %, dans la table 77.0 %, échange 1.69, volées 2.6 % des points
+ENTRAINEMENT 210000 pts, 138 s : services 97.0 %, touchées 71.4 %, dans la table 73.6 %, échange 1.46, volées 3.5 % des points
+ENTRAINEMENT 211000 pts, 138 s : services 97.4 %, touchées 74.9 %, dans la table 79.4 %, échange 1.80, volées 4.0 % des points
+ENTRAINEMENT 212000 pts, 139 s : services 90.7 %, touchées 74.1 %, dans la table 78.0 %, échange 1.64, volées 7.3 % des points
+ENTRAINEMENT 213000 pts, 140 s : services 96.7 %, touchées 77.4 %, dans la table 77.8 %, échange 1.89, volées 6.2 % des points
+ENTRAINEMENT 214000 pts, 141 s : services 97.1 %, touchées 76.3 %, dans la table 77.9 %, échange 1.83, volées 6.5 % des points
+ENTRAINEMENT 215000 pts, 142 s : services 97.2 %, touchées 80.3 %, dans la table 80.4 %, échange 2.20, volées 5.0 % des points
+ENTRAINEMENT 216000 pts, 142 s : services 96.6 %, touchées 83.4 %, dans la table 82.8 %, échange 2.61, volées 7.1 % des points
+ENTRAINEMENT 217000 pts, 143 s : services 95.6 %, touchées 79.2 %, dans la table 80.5 %, échange 2.10, volées 6.5 % des points
+ENTRAINEMENT 218000 pts, 144 s : services 96.3 %, touchées 80.0 %, dans la table 83.9 %, échange 2.35, volées 6.5 % des points
+ENTRAINEMENT 219000 pts, 145 s : services 96.3 %, touchées 77.4 %, dans la table 82.7 %, échange 2.07, volées 5.5 % des points
+ENTRAINEMENT 220000 pts, 146 s : services 84.0 %, touchées 71.1 %, dans la table 75.5 %, échange 1.34, volées 8.3 % des points
+ENTRAINEMENT 221000 pts, 147 s : services 81.6 %, touchées 73.8 %, dans la table 73.0 %, échange 1.41, volées 9.5 % des points
+ENTRAINEMENT 222000 pts, 147 s : services 96.9 %, touchées 77.9 %, dans la table 74.1 %, échange 1.80, volées 5.7 % des points
+ENTRAINEMENT 223000 pts, 148 s : services 96.0 %, touchées 76.0 %, dans la table 73.3 %, échange 1.65, volées 6.2 % des points
+ENTRAINEMENT 224000 pts, 149 s : services 96.8 %, touchées 75.7 %, dans la table 74.7 %, échange 1.69, volées 7.4 % des points
+ENTRAINEMENT 225000 pts, 150 s : services 92.1 %, touchées 75.8 %, dans la table 70.2 %, échange 1.53, volées 6.9 % des points
+ENTRAINEMENT 226000 pts, 150 s : services 96.2 %, touchées 77.5 %, dans la table 75.5 %, échange 1.81, volées 6.9 % des points
+ENTRAINEMENT 227000 pts, 151 s : services 96.6 %, touchées 75.5 %, dans la table 77.4 %, échange 1.77, volées 6.5 % des points
+ENTRAINEMENT 228000 pts, 152 s : services 96.6 %, touchées 83.7 %, dans la table 77.7 %, échange 2.32, volées 7.6 % des points
+ENTRAINEMENT 229000 pts, 153 s : services 97.8 %, touchées 85.9 %, dans la table 81.8 %, échange 2.83, volées 7.9 % des points
+ENTRAINEMENT 230000 pts, 154 s : services 96.3 %, touchées 88.2 %, dans la table 87.6 %, échange 3.73, volées 8.1 % des points
+ENTRAINEMENT 231000 pts, 155 s : services 96.6 %, touchées 88.9 %, dans la table 87.4 %, échange 3.85, volées 9.0 % des points
+ENTRAINEMENT 232000 pts, 156 s : services 97.7 %, touchées 89.5 %, dans la table 86.6 %, échange 3.90, volées 7.0 % des points
+ENTRAINEMENT 233000 pts, 157 s : services 96.9 %, touchées 80.8 %, dans la table 78.7 %, échange 2.15, volées 4.8 % des points
+ENTRAINEMENT 234000 pts, 158 s : services 97.4 %, touchées 84.2 %, dans la table 84.0 %, échange 2.80, volées 4.6 % des points
+ENTRAINEMENT 235000 pts, 159 s : services 96.8 %, touchées 87.6 %, dans la table 85.0 %, échange 3.32, volées 6.3 % des points
+ENTRAINEMENT 236000 pts, 160 s : services 96.6 %, touchées 84.6 %, dans la table 81.6 %, échange 2.64, volées 6.8 % des points
+ENTRAINEMENT 237000 pts, 161 s : services 97.2 %, touchées 88.7 %, dans la table 85.6 %, échange 3.58, volées 7.2 % des points
+ENTRAINEMENT 238000 pts, 162 s : services 97.1 %, touchées 87.6 %, dans la table 87.3 %, échange 3.61, volées 5.3 % des points
+ENTRAINEMENT 239000 pts, 163 s : services 96.2 %, touchées 87.1 %, dans la table 87.5 %, échange 3.53, volées 5.7 % des points
+ENTRAINEMENT 240000 pts, 164 s : services 97.1 %, touchées 89.2 %, dans la table 88.0 %, échange 4.04, volées 8.5 % des points
+ENTRAINEMENT 241000 pts, 165 s : services 97.3 %, touchées 89.5 %, dans la table 87.7 %, échange 4.04, volées 6.1 % des points
+ENTRAINEMENT 242000 pts, 166 s : services 95.9 %, touchées 89.8 %, dans la table 85.0 %, échange 3.64, volées 5.5 % des points
+ENTRAINEMENT 243000 pts, 167 s : services 96.5 %, touchées 85.7 %, dans la table 86.6 %, échange 3.21, volées 4.7 % des points
+ENTRAINEMENT 244000 pts, 168 s : services 97.7 %, touchées 88.5 %, dans la table 88.1 %, échange 3.92, volées 4.0 % des points
+ENTRAINEMENT 245000 pts, 170 s : services 95.6 %, touchées 91.6 %, dans la table 88.9 %, échange 4.71, volées 6.5 % des points
+ENTRAINEMENT 246000 pts, 171 s : services 96.7 %, touchées 91.6 %, dans la table 89.2 %, échange 4.87, volées 6.1 % des points
+ENTRAINEMENT 247000 pts, 172 s : services 97.5 %, touchées 89.7 %, dans la table 87.5 %, échange 4.06, volées 5.2 % des points
+ENTRAINEMENT 248000 pts, 173 s : services 96.8 %, touchées 92.0 %, dans la table 88.1 %, échange 4.70, volées 6.6 % des points
+ENTRAINEMENT 249000 pts, 175 s : services 97.4 %, touchées 90.5 %, dans la table 88.8 %, échange 4.50, volées 5.5 % des points
+ENTRAINEMENT 250000 pts, 176 s : services 96.3 %, touchées 91.0 %, dans la table 87.5 %, échange 4.30, volées 7.0 % des points
+ENTRAINEMENT 251000 pts, 177 s : services 97.1 %, touchées 92.1 %, dans la table 88.6 %, échange 4.86, volées 4.9 % des points
+ENTRAINEMENT 252000 pts, 179 s : services 97.5 %, touchées 92.1 %, dans la table 88.7 %, échange 4.91, volées 6.0 % des points
+ENTRAINEMENT 253000 pts, 180 s : services 96.1 %, touchées 88.5 %, dans la table 87.0 %, échange 3.70, volées 5.6 % des points
+ENTRAINEMENT 254000 pts, 181 s : services 96.8 %, touchées 91.4 %, dans la table 88.1 %, échange 4.55, volées 5.5 % des points
+ENTRAINEMENT 255000 pts, 182 s : services 96.7 %, touchées 90.2 %, dans la table 87.9 %, échange 4.20, volées 6.6 % des points
+ENTRAINEMENT 256000 pts, 183 s : services 97.1 %, touchées 89.9 %, dans la table 87.0 %, échange 4.00, volées 5.5 % des points
+ENTRAINEMENT 257000 pts, 184 s : services 97.9 %, touchées 87.4 %, dans la table 86.1 %, échange 3.45, volées 4.4 % des points
+ENTRAINEMENT 258000 pts, 185 s : services 96.7 %, touchées 88.7 %, dans la table 85.9 %, échange 3.61, volées 4.5 % des points
+ENTRAINEMENT 259000 pts, 186 s : services 95.8 %, touchées 88.7 %, dans la table 86.7 %, échange 3.68, volées 4.0 % des points
+ENTRAINEMENT 260000 pts, 188 s : services 96.8 %, touchées 89.3 %, dans la table 85.9 %, échange 3.72, volées 3.9 % des points
+ENTRAINEMENT 261000 pts, 189 s : services 96.5 %, touchées 89.9 %, dans la table 86.6 %, échange 3.92, volées 4.4 % des points
+ENTRAINEMENT 262000 pts, 190 s : services 96.6 %, touchées 88.5 %, dans la table 86.3 %, échange 3.61, volées 4.1 % des points
+ENTRAINEMENT 263000 pts, 191 s : services 96.2 %, touchées 88.3 %, dans la table 85.2 %, échange 3.42, volées 5.0 % des points
+ENTRAINEMENT 264000 pts, 192 s : services 97.3 %, touchées 92.7 %, dans la table 88.4 %, échange 5.01, volées 5.6 % des points
+ENTRAINEMENT 265000 pts, 194 s : services 97.4 %, touchées 92.3 %, dans la table 88.7 %, échange 4.97, volées 4.9 % des points
+ENTRAINEMENT 266000 pts, 195 s : services 97.4 %, touchées 92.4 %, dans la table 88.7 %, échange 4.98, volées 5.9 % des points
+ENTRAINEMENT 267000 pts, 197 s : services 97.5 %, touchées 92.8 %, dans la table 89.7 %, échange 5.39, volées 4.5 % des points
+ENTRAINEMENT 268000 pts, 198 s : services 97.2 %, touchées 91.3 %, dans la table 88.7 %, échange 4.69, volées 4.0 % des points
+ENTRAINEMENT 269000 pts, 199 s : services 97.4 %, touchées 91.1 %, dans la table 87.8 %, échange 4.44, volées 4.5 % des points
+ENTRAINEMENT 270000 pts, 201 s : services 97.8 %, touchées 91.1 %, dans la table 88.3 %, échange 4.56, volées 4.1 % des points
+ENTRAINEMENT 271000 pts, 202 s : services 97.6 %, touchées 92.4 %, dans la table 88.5 %, échange 4.95, volées 5.4 % des points
+ENTRAINEMENT 272000 pts, 204 s : services 96.8 %, touchées 90.2 %, dans la table 85.3 %, échange 3.79, volées 6.5 % des points
+ENTRAINEMENT 273000 pts, 205 s : services 96.0 %, touchées 89.7 %, dans la table 86.6 %, échange 3.86, volées 3.8 % des points
+ENTRAINEMENT 274000 pts, 206 s : services 97.3 %, touchées 90.0 %, dans la table 87.2 %, échange 4.07, volées 4.1 % des points
+ENTRAINEMENT 275000 pts, 208 s : services 96.9 %, touchées 91.4 %, dans la table 88.6 %, échange 4.67, volées 2.8 % des points
+ENTRAINEMENT 276000 pts, 209 s : services 96.4 %, touchées 89.6 %, dans la table 88.0 %, échange 4.08, volées 4.5 % des points
+ENTRAINEMENT 277000 pts, 210 s : services 97.0 %, touchées 90.2 %, dans la table 87.2 %, échange 4.10, volées 3.6 % des points
+ENTRAINEMENT 278000 pts, 211 s : services 96.3 %, touchées 89.3 %, dans la table 87.8 %, échange 3.98, volées 4.5 % des points
+ENTRAINEMENT 279000 pts, 213 s : services 97.2 %, touchées 89.9 %, dans la table 87.2 %, échange 4.04, volées 4.2 % des points
+ENTRAINEMENT 280000 pts, 214 s : services 97.2 %, touchées 91.2 %, dans la table 88.9 %, échange 4.70, volées 4.9 % des points
+ENTRAINEMENT 281000 pts, 216 s : services 96.2 %, touchées 90.8 %, dans la table 89.6 %, échange 4.70, volées 3.9 % des points
+ENTRAINEMENT 282000 pts, 217 s : services 97.2 %, touchées 92.4 %, dans la table 89.4 %, échange 5.17, volées 4.5 % des points
+ENTRAINEMENT 283000 pts, 219 s : services 97.6 %, touchées 91.3 %, dans la table 88.1 %, échange 4.56, volées 4.9 % des points
+ENTRAINEMENT 284000 pts, 220 s : services 96.4 %, touchées 91.6 %, dans la table 88.8 %, échange 4.73, volées 5.5 % des points
+ENTRAINEMENT 285000 pts, 221 s : services 97.0 %, touchées 91.6 %, dans la table 88.4 %, échange 4.67, volées 4.9 % des points
+ENTRAINEMENT 286000 pts, 223 s : services 97.0 %, touchées 90.5 %, dans la table 89.2 %, échange 4.56, volées 4.1 % des points
+ENTRAINEMENT 287000 pts, 224 s : services 95.1 %, touchées 91.6 %, dans la table 89.0 %, échange 4.73, volées 5.2 % des points
+ENTRAINEMENT 288000 pts, 226 s : services 96.9 %, touchées 91.4 %, dans la table 88.0 %, échange 4.53, volées 4.7 % des points
+ENTRAINEMENT 289000 pts, 227 s : services 96.8 %, touchées 91.4 %, dans la table 88.8 %, échange 4.70, volées 4.4 % des points
+ENTRAINEMENT 290000 pts, 229 s : services 98.0 %, touchées 91.8 %, dans la table 88.2 %, échange 4.74, volées 4.9 % des points
+ENTRAINEMENT 291000 pts, 230 s : services 97.7 %, touchées 92.5 %, dans la table 88.6 %, échange 5.02, volées 4.2 % des points
+ENTRAINEMENT 292000 pts, 232 s : services 97.5 %, touchées 92.5 %, dans la table 88.3 %, échange 4.91, volées 4.3 % des points
+ENTRAINEMENT 293000 pts, 234 s : services 97.2 %, touchées 91.5 %, dans la table 87.8 %, échange 4.54, volées 5.2 % des points
+ENTRAINEMENT 294000 pts, 235 s : services 97.3 %, touchées 92.1 %, dans la table 89.0 %, échange 4.97, volées 5.7 % des points
+ENTRAINEMENT 295000 pts, 237 s : services 96.9 %, touchées 91.2 %, dans la table 89.2 %, échange 4.75, volées 6.5 % des points
+ENTRAINEMENT 296000 pts, 238 s : services 97.8 %, touchées 92.0 %, dans la table 88.7 %, échange 4.91, volées 5.5 % des points
+ENTRAINEMENT 297000 pts, 240 s : services 97.1 %, touchées 90.7 %, dans la table 88.1 %, échange 4.39, volées 5.9 % des points
+ENTRAINEMENT 298000 pts, 241 s : services 96.5 %, touchées 92.0 %, dans la table 87.2 %, échange 4.49, volées 6.2 % des points
+ENTRAINEMENT 299000 pts, 243 s : services 96.8 %, touchées 91.9 %, dans la table 87.9 %, échange 4.62, volées 5.2 % des points
+ENTRAINEMENT 300000 pts, 244 s : services 96.5 %, touchées 93.3 %, dans la table 90.2 %, échange 5.68, volées 5.6 % des points
+ENTRAINEMENT 301000 pts, 246 s : services 96.8 %, touchées 93.7 %, dans la table 91.6 %, échange 6.42, volées 5.1 % des points
+ENTRAINEMENT 302000 pts, 247 s : services 97.5 %, touchées 94.4 %, dans la table 92.2 %, échange 7.10, volées 4.8 % des points
+ENTRAINEMENT 303000 pts, 249 s : services 96.7 %, touchées 95.4 %, dans la table 92.7 %, échange 8.04, volées 3.5 % des points
+ENTRAINEMENT 304000 pts, 251 s : services 97.1 %, touchées 95.2 %, dans la table 92.2 %, échange 7.55, volées 6.1 % des points
+ENTRAINEMENT 305000 pts, 253 s : services 97.6 %, touchées 93.3 %, dans la table 91.1 %, échange 6.04, volées 4.2 % des points
+ENTRAINEMENT 306000 pts, 255 s : services 97.5 %, touchées 93.4 %, dans la table 92.1 %, échange 6.54, volées 4.2 % des points
+ENTRAINEMENT 307000 pts, 256 s : services 97.1 %, touchées 92.7 %, dans la table 89.3 %, échange 5.24, volées 4.4 % des points
+ENTRAINEMENT 308000 pts, 258 s : services 97.0 %, touchées 92.3 %, dans la table 89.8 %, échange 5.22, volées 5.0 % des points
+ENTRAINEMENT 309000 pts, 259 s : services 96.1 %, touchées 90.7 %, dans la table 89.0 %, échange 4.53, volées 4.2 % des points
+ENTRAINEMENT 310000 pts, 261 s : services 96.7 %, touchées 93.6 %, dans la table 90.2 %, échange 5.81, volées 3.1 % des points
+ENTRAINEMENT 311000 pts, 262 s : services 96.2 %, touchées 91.6 %, dans la table 89.8 %, échange 4.97, volées 5.0 % des points
+ENTRAINEMENT 312000 pts, 264 s : services 97.0 %, touchées 93.6 %, dans la table 91.6 %, échange 6.35, volées 3.4 % des points
+ENTRAINEMENT 313000 pts, 266 s : services 96.5 %, touchées 93.8 %, dans la table 90.5 %, échange 5.99, volées 7.0 % des points
+ENTRAINEMENT 314000 pts, 267 s : services 97.7 %, touchées 94.5 %, dans la table 91.2 %, échange 6.66, volées 3.7 % des points
+ENTRAINEMENT 315000 pts, 269 s : services 96.6 %, touchées 94.6 %, dans la table 91.8 %, échange 6.91, volées 4.8 % des points
+ENTRAINEMENT 316000 pts, 271 s : services 97.2 %, touchées 94.8 %, dans la table 91.8 %, échange 7.10, volées 5.3 % des points
+ENTRAINEMENT 317000 pts, 272 s : services 97.1 %, touchées 94.8 %, dans la table 91.4 %, échange 6.88, volées 4.5 % des points
+ENTRAINEMENT 318000 pts, 274 s : services 97.0 %, touchées 94.9 %, dans la table 91.0 %, échange 6.74, volées 7.3 % des points
+ENTRAINEMENT 319000 pts, 276 s : services 96.9 %, touchées 94.5 %, dans la table 91.3 %, échange 6.68, volées 3.0 % des points
+ENTRAINEMENT 320000 pts, 277 s : services 96.4 %, touchées 94.9 %, dans la table 91.3 %, échange 6.85, volées 4.5 % des points
+ENTRAINEMENT 321000 pts, 279 s : services 96.8 %, touchées 94.9 %, dans la table 92.2 %, échange 7.29, volées 4.0 % des points
+ENTRAINEMENT 322000 pts, 281 s : services 96.9 %, touchées 94.6 %, dans la table 90.6 %, échange 6.41, volées 4.6 % des points
+ENTRAINEMENT 323000 pts, 283 s : services 96.5 %, touchées 95.4 %, dans la table 92.3 %, échange 7.72, volées 4.7 % des points
+ENTRAINEMENT 324000 pts, 284 s : services 97.1 %, touchées 95.1 %, dans la table 91.6 %, échange 7.16, volées 5.0 % des points
+ENTRAINEMENT 325000 pts, 286 s : services 97.2 %, touchées 94.4 %, dans la table 92.3 %, échange 7.16, volées 4.1 % des points
+ENTRAINEMENT 326000 pts, 288 s : services 96.6 %, touchées 94.3 %, dans la table 90.9 %, échange 6.36, volées 4.4 % des points
+ENTRAINEMENT 327000 pts, 290 s : services 97.4 %, touchées 92.1 %, dans la table 90.3 %, échange 5.33, volées 4.7 % des points
+ENTRAINEMENT 328000 pts, 291 s : services 97.8 %, touchées 90.6 %, dans la table 87.7 %, échange 4.31, volées 4.1 % des points
+ENTRAINEMENT 329000 pts, 292 s : services 97.0 %, touchées 90.2 %, dans la table 87.8 %, échange 4.22, volées 4.6 % des points
+ENTRAINEMENT 330000 pts, 294 s : services 97.1 %, touchées 92.7 %, dans la table 86.8 %, échange 4.63, volées 5.4 % des points
+ENTRAINEMENT 331000 pts, 295 s : services 97.5 %, touchées 92.5 %, dans la table 89.6 %, échange 5.27, volées 5.6 % des points
+ENTRAINEMENT 332000 pts, 297 s : services 97.0 %, touchées 90.9 %, dans la table 88.9 %, échange 4.60, volées 5.4 % des points
+ENTRAINEMENT 333000 pts, 298 s : services 96.8 %, touchées 91.9 %, dans la table 90.0 %, échange 5.14, volées 4.9 % des points
+ENTRAINEMENT 334000 pts, 300 s : services 96.1 %, touchées 94.4 %, dans la table 89.7 %, échange 5.89, volées 5.2 % des points
+ENTRAINEMENT 335000 pts, 301 s : services 96.3 %, touchées 94.2 %, dans la table 90.3 %, échange 6.06, volées 5.3 % des points
+ENTRAINEMENT 336000 pts, 303 s : services 97.5 %, touchées 94.0 %, dans la table 91.1 %, échange 6.38, volées 4.2 % des points
+ENTRAINEMENT 337000 pts, 304 s : services 97.7 %, touchées 94.5 %, dans la table 90.8 %, échange 6.52, volées 6.2 % des points
+ENTRAINEMENT 338000 pts, 306 s : services 97.3 %, touchées 94.1 %, dans la table 91.5 %, échange 6.61, volées 3.8 % des points
+ENTRAINEMENT 339000 pts, 307 s : services 96.8 %, touchées 94.4 %, dans la table 90.9 %, échange 6.44, volées 4.1 % des points
+ENTRAINEMENT 340000 pts, 309 s : services 97.5 %, touchées 93.9 %, dans la table 90.6 %, échange 6.14, volées 3.8 % des points
+ENTRAINEMENT 341000 pts, 311 s : services 96.8 %, touchées 92.7 %, dans la table 89.4 %, échange 5.25, volées 4.2 % des points
+ENTRAINEMENT 342000 pts, 312 s : services 96.5 %, touchées 93.9 %, dans la table 90.5 %, échange 6.02, volées 4.7 % des points
+ENTRAINEMENT 343000 pts, 314 s : services 96.5 %, touchées 94.2 %, dans la table 90.9 %, échange 6.33, volées 4.8 % des points
+ENTRAINEMENT 344000 pts, 315 s : services 96.2 %, touchées 93.0 %, dans la table 91.1 %, échange 5.88, volées 5.6 % des points
+ENTRAINEMENT 345000 pts, 317 s : services 96.7 %, touchées 93.1 %, dans la table 91.6 %, échange 6.09, volées 4.4 % des points
+ENTRAINEMENT 346000 pts, 319 s : services 97.9 %, touchées 94.1 %, dans la table 91.7 %, échange 6.70, volées 4.7 % des points
+ENTRAINEMENT 347000 pts, 321 s : services 97.0 %, touchées 94.5 %, dans la table 91.6 %, échange 6.84, volées 4.7 % des points
+ENTRAINEMENT 348000 pts, 322 s : services 97.0 %, touchées 94.0 %, dans la table 90.6 %, échange 6.12, volées 4.6 % des points
+ENTRAINEMENT 349000 pts, 324 s : services 97.7 %, touchées 94.3 %, dans la table 90.9 %, échange 6.45, volées 3.8 % des points
+ENTRAINEMENT 350000 pts, 325 s : services 97.5 %, touchées 92.4 %, dans la table 89.6 %, échange 5.25, volées 4.4 % des points
+ENTRAINEMENT 351000 pts, 327 s : services 96.7 %, touchées 91.3 %, dans la table 89.7 %, échange 4.89, volées 5.3 % des points
+ENTRAINEMENT 352000 pts, 329 s : services 96.8 %, touchées 91.7 %, dans la table 88.1 %, échange 4.62, volées 6.0 % des points
+ENTRAINEMENT 353000 pts, 330 s : services 98.2 %, touchées 90.2 %, dans la table 88.6 %, échange 4.42, volées 5.5 % des points
+ENTRAINEMENT 354000 pts, 332 s : services 96.5 %, touchées 90.8 %, dans la table 88.5 %, échange 4.45, volées 4.3 % des points
+ENTRAINEMENT 355000 pts, 333 s : services 97.0 %, touchées 91.2 %, dans la table 86.7 %, échange 4.24, volées 4.8 % des points
+ENTRAINEMENT 356000 pts, 335 s : services 97.6 %, touchées 89.8 %, dans la table 88.1 %, échange 4.19, volées 5.1 % des points
+ENTRAINEMENT 357000 pts, 336 s : services 97.4 %, touchées 90.9 %, dans la table 89.8 %, échange 4.83, volées 4.9 % des points
+ENTRAINEMENT 358000 pts, 338 s : services 97.6 %, touchées 90.8 %, dans la table 89.4 %, échange 4.70, volées 3.8 % des points
+ENTRAINEMENT 359000 pts, 339 s : services 96.5 %, touchées 92.0 %, dans la table 90.1 %, échange 5.17, volées 3.4 % des points
+ENTRAINEMENT 360000 pts, 341 s : services 97.2 %, touchées 92.8 %, dans la table 90.1 %, échange 5.49, volées 3.4 % des points
+ENTRAINEMENT 361000 pts, 343 s : services 97.0 %, touchées 92.8 %, dans la table 89.9 %, échange 5.44, volées 3.9 % des points
+ENTRAINEMENT 362000 pts, 345 s : services 97.4 %, touchées 91.4 %, dans la table 88.3 %, échange 4.61, volées 4.6 % des points
+ENTRAINEMENT 363000 pts, 346 s : services 97.3 %, touchées 92.3 %, dans la table 89.7 %, échange 5.21, volées 7.3 % des points
+ENTRAINEMENT 364000 pts, 348 s : services 97.1 %, touchées 92.0 %, dans la table 88.6 %, échange 4.84, volées 5.6 % des points
+ENTRAINEMENT 365000 pts, 350 s : services 97.0 %, touchées 92.3 %, dans la table 89.3 %, échange 5.11, volées 3.9 % des points
+ENTRAINEMENT 366000 pts, 351 s : services 97.5 %, touchées 92.6 %, dans la table 88.3 %, échange 4.95, volées 4.5 % des points
+ENTRAINEMENT 367000 pts, 353 s : services 97.2 %, touchées 92.4 %, dans la table 86.5 %, échange 4.46, volées 4.5 % des points
+ENTRAINEMENT 368000 pts, 354 s : services 96.2 %, touchées 92.3 %, dans la table 87.5 %, échange 4.64, volées 4.7 % des points
+ENTRAINEMENT 369000 pts, 356 s : services 97.2 %, touchées 92.7 %, dans la table 88.5 %, échange 5.01, volées 4.4 % des points
+ENTRAINEMENT 370000 pts, 358 s : services 97.4 %, touchées 92.1 %, dans la table 89.1 %, échange 5.00, volées 4.6 % des points
+ENTRAINEMENT 371000 pts, 359 s : services 97.2 %, touchées 93.2 %, dans la table 88.5 %, échange 5.18, volées 4.0 % des points
+ENTRAINEMENT 372000 pts, 361 s : services 97.4 %, touchées 91.9 %, dans la table 87.8 %, échange 4.64, volées 5.0 % des points
+ENTRAINEMENT 373000 pts, 363 s : services 97.8 %, touchées 90.4 %, dans la table 88.5 %, échange 4.43, volées 4.0 % des points
+ENTRAINEMENT 374000 pts, 364 s : services 97.4 %, touchées 84.6 %, dans la table 86.3 %, échange 3.07, volées 4.0 % des points
+ENTRAINEMENT 375000 pts, 365 s : services 95.7 %, touchées 85.7 %, dans la table 83.6 %, échange 2.90, volées 4.7 % des points
+ENTRAINEMENT 376000 pts, 366 s : services 95.5 %, touchées 90.9 %, dans la table 89.0 %, échange 4.56, volées 5.4 % des points
+ENTRAINEMENT 377000 pts, 368 s : services 96.8 %, touchées 93.2 %, dans la table 91.0 %, échange 5.93, volées 6.2 % des points
+ENTRAINEMENT 378000 pts, 369 s : services 95.9 %, touchées 93.2 %, dans la table 89.9 %, échange 5.50, volées 7.3 % des points
+ENTRAINEMENT 379000 pts, 371 s : services 96.9 %, touchées 93.4 %, dans la table 90.7 %, échange 5.95, volées 5.1 % des points
+ENTRAINEMENT 380000 pts, 373 s : services 96.3 %, touchées 93.1 %, dans la table 90.2 %, échange 5.60, volées 7.6 % des points
+ENTRAINEMENT 381000 pts, 375 s : services 96.3 %, touchées 93.1 %, dans la table 91.0 %, échange 5.87, volées 5.9 % des points
+ENTRAINEMENT 382000 pts, 377 s : services 96.7 %, touchées 94.0 %, dans la table 91.6 %, échange 6.55, volées 5.6 % des points
+ENTRAINEMENT 383000 pts, 379 s : services 96.0 %, touchées 93.7 %, dans la table 91.9 %, échange 6.48, volées 6.0 % des points
+ENTRAINEMENT 384000 pts, 380 s : services 96.2 %, touchées 95.1 %, dans la table 91.2 %, échange 6.86, volées 3.7 % des points
+ENTRAINEMENT 385000 pts, 382 s : services 96.0 %, touchées 93.4 %, dans la table 91.0 %, échange 5.96, volées 6.0 % des points
+ENTRAINEMENT 386000 pts, 384 s : services 96.9 %, touchées 93.8 %, dans la table 90.5 %, échange 6.01, volées 7.1 % des points
+ENTRAINEMENT 387000 pts, 386 s : services 97.9 %, touchées 92.5 %, dans la table 90.2 %, échange 5.48, volées 6.9 % des points
+ENTRAINEMENT 388000 pts, 388 s : services 94.7 %, touchées 94.5 %, dans la table 92.8 %, échange 7.26, volées 6.7 % des points
+ENTRAINEMENT 389000 pts, 390 s : services 96.1 %, touchées 94.2 %, dans la table 92.7 %, échange 7.14, volées 4.9 % des points
+ENTRAINEMENT 390000 pts, 392 s : services 96.0 %, touchées 94.1 %, dans la table 91.7 %, échange 6.59, volées 4.1 % des points
+ENTRAINEMENT 391000 pts, 394 s : services 96.7 %, touchées 93.7 %, dans la table 91.7 %, échange 6.45, volées 5.0 % des points
+ENTRAINEMENT 392000 pts, 396 s : services 96.7 %, touchées 93.7 %, dans la table 91.3 %, échange 6.26, volées 6.0 % des points
+ENTRAINEMENT 393000 pts, 398 s : services 96.1 %, touchées 94.7 %, dans la table 91.2 %, échange 6.70, volées 5.0 % des points
+ENTRAINEMENT 394000 pts, 400 s : services 96.6 %, touchées 94.6 %, dans la table 89.9 %, échange 6.10, volées 4.9 % des points
+ENTRAINEMENT 395000 pts, 402 s : services 96.3 %, touchées 93.8 %, dans la table 90.0 %, échange 5.81, volées 4.5 % des points
+ENTRAINEMENT 396000 pts, 404 s : services 97.1 %, touchées 92.8 %, dans la table 90.3 %, échange 5.55, volées 3.9 % des points
+ENTRAINEMENT 397000 pts, 406 s : services 95.6 %, touchées 92.6 %, dans la table 90.6 %, échange 5.49, volées 4.4 % des points
+ENTRAINEMENT 398000 pts, 408 s : services 95.8 %, touchées 93.3 %, dans la table 90.1 %, échange 5.64, volées 4.2 % des points
+ENTRAINEMENT 399000 pts, 410 s : services 97.0 %, touchées 93.3 %, dans la table 90.1 %, échange 5.70, volées 4.6 % des points
+ENTRAINEMENT 400000 pts, 412 s : services 96.9 %, touchées 93.1 %, dans la table 90.1 %, échange 5.63, volées 5.0 % des points
+ENTRAINEMENT 401000 pts, 415 s : services 97.8 %, touchées 92.8 %, dans la table 89.3 %, échange 5.32, volées 4.7 % des points
+ENTRAINEMENT 402000 pts, 417 s : services 96.9 %, touchées 93.5 %, dans la table 90.1 %, échange 5.76, volées 4.0 % des points
+ENTRAINEMENT 403000 pts, 419 s : services 96.9 %, touchées 94.7 %, dans la table 90.1 %, échange 6.27, volées 5.5 % des points
+ENTRAINEMENT 404000 pts, 422 s : services 97.7 %, touchées 94.8 %, dans la table 90.4 %, échange 6.47, volées 5.3 % des points
+ENTRAINEMENT 405000 pts, 424 s : services 96.8 %, touchées 94.4 %, dans la table 90.0 %, échange 6.10, volées 6.5 % des points
+ENTRAINEMENT 406000 pts, 427 s : services 97.7 %, touchées 94.1 %, dans la table 90.0 %, échange 6.02, volées 4.8 % des points
+ENTRAINEMENT 407000 pts, 429 s : services 96.6 %, touchées 94.3 %, dans la table 90.0 %, échange 6.02, volées 6.7 % des points
+ENTRAINEMENT 408000 pts, 432 s : services 96.5 %, touchées 93.6 %, dans la table 90.5 %, échange 5.93, volées 5.0 % des points
+ENTRAINEMENT 409000 pts, 435 s : services 96.3 %, touchées 94.3 %, dans la table 90.3 %, échange 6.12, volées 6.8 % des points
+ENTRAINEMENT 410000 pts, 438 s : services 97.2 %, touchées 93.6 %, dans la table 90.3 %, échange 5.91, volées 5.9 % des points
+ENTRAINEMENT 411000 pts, 441 s : services 96.9 %, touchées 94.1 %, dans la table 89.9 %, échange 5.94, volées 6.0 % des points
+ENTRAINEMENT 412000 pts, 443 s : services 97.6 %, touchées 92.5 %, dans la table 90.1 %, échange 5.40, volées 6.4 % des points
+ENTRAINEMENT 413000 pts, 445 s : services 96.9 %, touchées 90.8 %, dans la table 90.9 %, échange 5.03, volées 3.9 % des points
+ENTRAINEMENT 414000 pts, 447 s : services 97.1 %, touchées 93.2 %, dans la table 89.6 %, échange 5.49, volées 5.3 % des points
+ENTRAINEMENT 415000 pts, 450 s : services 97.2 %, touchées 93.3 %, dans la table 91.4 %, échange 6.17, volées 3.5 % des points
+ENTRAINEMENT 416000 pts, 453 s : services 97.1 %, touchées 94.5 %, dans la table 91.7 %, échange 6.88, volées 4.0 % des points
+ENTRAINEMENT 417000 pts, 456 s : services 97.5 %, touchées 94.4 %, dans la table 92.5 %, échange 7.25, volées 3.5 % des points
+ENTRAINEMENT 418000 pts, 459 s : services 98.0 %, touchées 93.5 %, dans la table 91.7 %, échange 6.43, volées 4.1 % des points
+ENTRAINEMENT 419000 pts, 462 s : services 96.9 %, touchées 93.4 %, dans la table 90.3 %, échange 5.81, volées 4.3 % des points
+ENTRAINEMENT 420000 pts, 465 s : services 96.3 %, touchées 94.1 %, dans la table 91.6 %, échange 6.56, volées 3.5 % des points
+ENTRAINEMENT 421000 pts, 468 s : services 96.7 %, touchées 94.7 %, dans la table 92.6 %, échange 7.46, volées 3.6 % des points
+ENTRAINEMENT 422000 pts, 471 s : services 97.1 %, touchées 93.8 %, dans la table 92.9 %, échange 7.10, volées 4.6 % des points
+ENTRAINEMENT 423000 pts, 476 s : services 97.4 %, touchées 93.4 %, dans la table 93.0 %, échange 6.97, volées 2.6 % des points
+ENTRAINEMENT 424000 pts, 480 s : services 96.8 %, touchées 94.0 %, dans la table 92.4 %, échange 6.92, volées 3.4 % des points
+ENTRAINEMENT 425000 pts, 485 s : services 97.7 %, touchées 94.9 %, dans la table 92.8 %, échange 7.73, volées 2.2 % des points
+ENTRAINEMENT 426000 pts, 490 s : services 96.9 %, touchées 94.6 %, dans la table 93.4 %, échange 7.90, volées 4.0 % des points
+ENTRAINEMENT 427000 pts, 495 s : services 96.8 %, touchées 95.0 %, dans la table 92.8 %, échange 7.74, volées 3.6 % des points
+ENTRAINEMENT 428000 pts, 500 s : services 97.3 %, touchées 94.8 %, dans la table 93.1 %, échange 7.87, volées 3.7 % des points
+ENTRAINEMENT 429000 pts, 505 s : services 96.8 %, touchées 94.8 %, dans la table 92.6 %, échange 7.49, volées 4.2 % des points
+ENTRAINEMENT 430000 pts, 510 s : services 97.2 %, touchées 93.9 %, dans la table 91.0 %, échange 6.27, volées 4.0 % des points
+ENTRAINEMENT 431000 pts, 515 s : services 96.7 %, touchées 94.1 %, dans la table 91.9 %, échange 6.71, volées 4.1 % des points
+ENTRAINEMENT 432000 pts, 519 s : services 97.7 %, touchées 93.8 %, dans la table 92.0 %, échange 6.65, volées 5.2 % des points
+ENTRAINEMENT 433000 pts, 524 s : services 97.8 %, touchées 93.8 %, dans la table 91.8 %, échange 6.60, volées 4.3 % des points
+ENTRAINEMENT 434000 pts, 529 s : services 97.6 %, touchées 93.6 %, dans la table 91.7 %, échange 6.48, volées 5.3 % des points
+ENTRAINEMENT 435000 pts, 533 s : services 97.5 %, touchées 93.7 %, dans la table 91.2 %, échange 6.27, volées 4.0 % des points
+ENTRAINEMENT 436000 pts, 537 s : services 97.6 %, touchées 92.7 %, dans la table 91.9 %, échange 6.11, volées 4.3 % des points
+ENTRAINEMENT 437000 pts, 541 s : services 96.7 %, touchées 92.0 %, dans la table 91.8 %, échange 5.74, volées 3.6 % des points
+ENTRAINEMENT 438000 pts, 546 s : services 97.6 %, touchées 92.9 %, dans la table 91.8 %, échange 6.17, volées 5.0 % des points
+ENTRAINEMENT 439000 pts, 550 s : services 97.2 %, touchées 93.8 %, dans la table 91.9 %, échange 6.62, volées 4.1 % des points
+ENTRAINEMENT 440000 pts, 555 s : services 96.2 %, touchées 93.6 %, dans la table 92.6 %, échange 6.76, volées 3.8 % des points
+ENTRAINEMENT 441000 pts, 559 s : services 97.8 %, touchées 92.4 %, dans la table 92.4 %, échange 6.17, volées 3.4 % des points
+ENTRAINEMENT 442000 pts, 564 s : services 96.8 %, touchées 93.7 %, dans la table 92.4 %, échange 6.74, volées 3.9 % des points
+ENTRAINEMENT 443000 pts, 568 s : services 96.4 %, touchées 93.8 %, dans la table 92.0 %, échange 6.61, volées 3.0 % des points
+ENTRAINEMENT 444000 pts, 572 s : services 97.7 %, touchées 92.6 %, dans la table 91.3 %, échange 5.85, volées 4.8 % des points
+ENTRAINEMENT 445000 pts, 576 s : services 97.5 %, touchées 92.9 %, dans la table 91.9 %, échange 6.20, volées 3.6 % des points
+ENTRAINEMENT 446000 pts, 581 s : services 97.0 %, touchées 93.9 %, dans la table 92.9 %, échange 7.11, volées 4.1 % des points
+ENTRAINEMENT 447000 pts, 585 s : services 97.3 %, touchées 93.2 %, dans la table 92.7 %, échange 6.68, volées 5.1 % des points
+ENTRAINEMENT 448000 pts, 590 s : services 97.0 %, touchées 93.3 %, dans la table 93.4 %, échange 7.07, volées 2.7 % des points
+ENTRAINEMENT 449000 pts, 594 s : services 96.8 %, touchées 92.9 %, dans la table 92.3 %, échange 6.27, volées 3.1 % des points
+ENTRAINEMENT 450000 pts, 598 s : services 97.4 %, touchées 92.5 %, dans la table 92.9 %, échange 6.41, volées 3.4 % des points
+ENTRAINEMENT 451000 pts, 602 s : services 98.0 %, touchées 91.9 %, dans la table 91.8 %, échange 5.75, volées 4.9 % des points
+ENTRAINEMENT 452000 pts, 607 s : services 97.5 %, touchées 93.6 %, dans la table 93.0 %, échange 7.06, volées 4.1 % des points
+ENTRAINEMENT 453000 pts, 612 s : services 97.1 %, touchées 94.3 %, dans la table 93.4 %, échange 7.69, volées 3.5 % des points
+ENTRAINEMENT 454000 pts, 617 s : services 97.6 %, touchées 94.0 %, dans la table 93.5 %, échange 7.53, volées 3.9 % des points
+ENTRAINEMENT 455000 pts, 621 s : services 96.9 %, touchées 93.6 %, dans la table 92.1 %, échange 6.57, volées 3.5 % des points
+ENTRAINEMENT 456000 pts, 626 s : services 97.5 %, touchées 94.0 %, dans la table 92.7 %, échange 7.11, volées 4.5 % des points
+ENTRAINEMENT 457000 pts, 631 s : services 97.8 %, touchées 93.6 %, dans la table 93.4 %, échange 7.26, volées 3.7 % des points
+ENTRAINEMENT 458000 pts, 635 s : services 97.5 %, touchées 93.2 %, dans la table 93.0 %, échange 6.81, volées 3.5 % des points
+ENTRAINEMENT 459000 pts, 640 s : services 97.3 %, touchées 93.9 %, dans la table 92.5 %, échange 6.95, volées 4.7 % des points
+ENTRAINEMENT 460000 pts, 645 s : services 97.4 %, touchées 94.2 %, dans la table 92.6 %, échange 7.18, volées 3.4 % des points
+ENTRAINEMENT 461000 pts, 650 s : services 96.4 %, touchées 93.7 %, dans la table 92.6 %, échange 6.83, volées 2.9 % des points
+ENTRAINEMENT 462000 pts, 654 s : services 97.3 %, touchées 93.3 %, dans la table 92.0 %, échange 6.44, volées 3.8 % des points
+ENTRAINEMENT 463000 pts, 659 s : services 96.4 %, touchées 93.9 %, dans la table 92.3 %, échange 6.78, volées 4.1 % des points
+ENTRAINEMENT 464000 pts, 664 s : services 95.9 %, touchées 94.1 %, dans la table 93.0 %, échange 7.24, volées 3.2 % des points
+ENTRAINEMENT 465000 pts, 668 s : services 97.0 %, touchées 94.1 %, dans la table 92.5 %, échange 7.06, volées 3.0 % des points
+ENTRAINEMENT 466000 pts, 673 s : services 96.7 %, touchées 93.5 %, dans la table 92.8 %, échange 6.81, volées 3.5 % des points
+ENTRAINEMENT 467000 pts, 678 s : services 96.2 %, touchées 93.3 %, dans la table 92.2 %, échange 6.44, volées 3.3 % des points
+ENTRAINEMENT 468000 pts, 681 s : services 96.6 %, touchées 89.8 %, dans la table 88.9 %, échange 4.31, volées 4.0 % des points
+ENTRAINEMENT 469000 pts, 685 s : services 97.8 %, touchées 90.6 %, dans la table 89.1 %, échange 4.63, volées 3.1 % des points
+ENTRAINEMENT 470000 pts, 688 s : services 96.0 %, touchées 90.0 %, dans la table 89.6 %, échange 4.49, volées 4.3 % des points
+ENTRAINEMENT 471000 pts, 691 s : services 97.3 %, touchées 92.2 %, dans la table 90.2 %, échange 5.34, volées 6.7 % des points
+ENTRAINEMENT 472000 pts, 696 s : services 96.3 %, touchées 94.5 %, dans la table 92.1 %, échange 7.06, volées 4.3 % des points
+ENTRAINEMENT 473000 pts, 702 s : services 96.4 %, touchées 94.9 %, dans la table 93.6 %, échange 8.19, volées 2.8 % des points
+ENTRAINEMENT 474000 pts, 708 s : services 97.8 %, touchées 95.3 %, dans la table 93.2 %, échange 8.31, volées 3.3 % des points
+ENTRAINEMENT 475000 pts, 714 s : services 96.6 %, touchées 94.9 %, dans la table 93.4 %, échange 8.09, volées 4.5 % des points
+ENTRAINEMENT 476000 pts, 719 s : services 96.8 %, touchées 94.4 %, dans la table 93.7 %, échange 7.92, volées 3.3 % des points
+ENTRAINEMENT 477000 pts, 724 s : services 96.3 %, touchées 95.0 %, dans la table 93.7 %, échange 8.30, volées 3.7 % des points
+ENTRAINEMENT 478000 pts, 730 s : services 96.0 %, touchées 95.3 %, dans la table 94.0 %, échange 8.76, volées 4.7 % des points
+ENTRAINEMENT 479000 pts, 735 s : services 96.6 %, touchées 95.4 %, dans la table 93.3 %, échange 8.36, volées 5.0 % des points
+ENTRAINEMENT 480000 pts, 740 s : services 96.8 %, touchées 94.9 %, dans la table 93.0 %, échange 7.82, volées 4.8 % des points
+ENTRAINEMENT 481000 pts, 746 s : services 97.6 %, touchées 95.1 %, dans la table 93.8 %, échange 8.60, volées 4.6 % des points
+ENTRAINEMENT 482000 pts, 752 s : services 97.2 %, touchées 95.3 %, dans la table 94.0 %, échange 8.91, volées 3.8 % des points
+ENTRAINEMENT 483000 pts, 758 s : services 97.0 %, touchées 95.3 %, dans la table 94.3 %, échange 9.13, volées 2.7 % des points
+ENTRAINEMENT 484000 pts, 764 s : services 97.6 %, touchées 95.5 %, dans la table 94.2 %, échange 9.27, volées 4.3 % des points
+ENTRAINEMENT 485000 pts, 770 s : services 96.9 %, touchées 95.3 %, dans la table 94.2 %, échange 9.04, volées 3.9 % des points
+ENTRAINEMENT 486000 pts, 775 s : services 96.0 %, touchées 95.5 %, dans la table 93.9 %, échange 8.89, volées 3.4 % des points
+ENTRAINEMENT 487000 pts, 782 s : services 97.5 %, touchées 96.1 %, dans la table 94.3 %, échange 10.00, volées 3.4 % des points
+ENTRAINEMENT 488000 pts, 788 s : services 95.5 %, touchées 95.7 %, dans la table 93.9 %, échange 9.09, volées 4.3 % des points
+ENTRAINEMENT 489000 pts, 794 s : services 95.9 %, touchées 95.9 %, dans la table 94.7 %, échange 10.00, volées 3.4 % des points
+ENTRAINEMENT 490000 pts, 800 s : services 97.0 %, touchées 95.6 %, dans la table 93.7 %, échange 8.89, volées 3.2 % des points
+ENTRAINEMENT 491000 pts, 806 s : services 97.6 %, touchées 95.6 %, dans la table 94.6 %, échange 9.74, volées 2.5 % des points
+ENTRAINEMENT 492000 pts, 812 s : services 96.4 %, touchées 95.2 %, dans la table 93.8 %, échange 8.61, volées 4.2 % des points
+ENTRAINEMENT 493000 pts, 818 s : services 97.4 %, touchées 95.4 %, dans la table 94.2 %, échange 9.24, volées 4.1 % des points
+ENTRAINEMENT 494000 pts, 824 s : services 96.6 %, touchées 95.5 %, dans la table 94.3 %, échange 9.30, volées 3.7 % des points
+ENTRAINEMENT 495000 pts, 830 s : services 96.8 %, touchées 95.7 %, dans la table 93.9 %, échange 9.16, volées 4.2 % des points
+ENTRAINEMENT 496000 pts, 835 s : services 97.2 %, touchées 95.4 %, dans la table 94.0 %, échange 8.96, volées 4.1 % des points
+ENTRAINEMENT 497000 pts, 841 s : services 97.1 %, touchées 94.8 %, dans la table 93.6 %, échange 8.16, volées 2.5 % des points
+ENTRAINEMENT 498000 pts, 845 s : services 97.7 %, touchées 94.1 %, dans la table 92.8 %, échange 7.28, volées 3.3 % des points
+ENTRAINEMENT 499000 pts, 851 s : services 98.1 %, touchées 94.8 %, dans la table 93.1 %, échange 7.88, volées 3.1 % des points
+ENTRAINEMENT 500000 pts, 856 s : services 96.6 %, touchées 94.8 %, dans la table 93.1 %, échange 7.79, volées 3.6 % des points
+ENTRAINEMENT 501000 pts, 861 s : services 96.5 %, touchées 94.8 %, dans la table 93.0 %, échange 7.73, volées 4.6 % des points
+ENTRAINEMENT 502000 pts, 866 s : services 96.7 %, touchées 95.2 %, dans la table 93.1 %, échange 8.10, volées 3.0 % des points
+ENTRAINEMENT 503000 pts, 872 s : services 97.3 %, touchées 94.9 %, dans la table 93.3 %, échange 8.04, volées 4.3 % des points
+ENTRAINEMENT 504000 pts, 877 s : services 96.3 %, touchées 95.7 %, dans la table 93.5 %, échange 8.78, volées 3.9 % des points
+ENTRAINEMENT 505000 pts, 883 s : services 96.8 %, touchées 95.7 %, dans la table 93.8 %, échange 9.11, volées 2.8 % des points
+ENTRAINEMENT 506000 pts, 889 s : services 96.4 %, touchées 96.3 %, dans la table 93.2 %, échange 9.01, volées 2.6 % des points
+ENTRAINEMENT 507000 pts, 895 s : services 97.1 %, touchées 95.8 %, dans la table 92.9 %, échange 8.44, volées 3.1 % des points
+ENTRAINEMENT 508000 pts, 901 s : services 97.6 %, touchées 95.9 %, dans la table 92.9 %, échange 8.60, volées 2.0 % des points
+ENTRAINEMENT 509000 pts, 906 s : services 97.8 %, touchées 95.9 %, dans la table 92.6 %, échange 8.34, volées 2.9 % des points
+ENTRAINEMENT 510000 pts, 912 s : services 98.4 %, touchées 95.9 %, dans la table 92.9 %, échange 8.64, volées 3.5 % des points
+ENTRAINEMENT 511000 pts, 918 s : services 96.8 %, touchées 95.7 %, dans la table 93.7 %, échange 8.99, volées 3.2 % des points
+ENTRAINEMENT 512000 pts, 925 s : services 95.9 %, touchées 96.0 %, dans la table 93.4 %, échange 8.89, volées 2.5 % des points
+ENTRAINEMENT 513000 pts, 930 s : services 96.9 %, touchées 95.9 %, dans la table 93.1 %, échange 8.68, volées 3.0 % des points
+ENTRAINEMENT 514000 pts, 936 s : services 98.0 %, touchées 95.9 %, dans la table 93.6 %, échange 9.23, volées 3.2 % des points
+ENTRAINEMENT 515000 pts, 942 s : services 96.7 %, touchées 95.4 %, dans la table 93.6 %, échange 8.60, volées 2.5 % des points
+ENTRAINEMENT 516000 pts, 947 s : services 96.4 %, touchées 95.6 %, dans la table 92.8 %, échange 8.16, volées 4.6 % des points
+ENTRAINEMENT 517000 pts, 951 s : services 97.4 %, touchées 95.5 %, dans la table 92.9 %, échange 8.29, volées 3.3 % des points
+ENTRAINEMENT 518000 pts, 954 s : services 97.7 %, touchées 95.5 %, dans la table 92.6 %, échange 8.09, volées 4.2 % des points
+ENTRAINEMENT 519000 pts, 957 s : services 97.6 %, touchées 96.0 %, dans la table 92.8 %, échange 8.62, volées 3.7 % des points
+ENTRAINEMENT 520000 pts, 960 s : services 97.9 %, touchées 96.1 %, dans la table 93.3 %, échange 9.07, volées 1.7 % des points
+ENTRAINEMENT 521000 pts, 962 s : services 96.7 %, touchées 95.2 %, dans la table 93.3 %, échange 8.27, volées 2.5 % des points
+ENTRAINEMENT 522000 pts, 965 s : services 97.6 %, touchées 95.4 %, dans la table 93.3 %, échange 8.51, volées 2.5 % des points
+ENTRAINEMENT 523000 pts, 968 s : services 97.1 %, touchées 95.2 %, dans la table 93.6 %, échange 8.54, volées 4.9 % des points
+ENTRAINEMENT 524000 pts, 970 s : services 97.4 %, touchées 95.8 %, dans la table 93.1 %, échange 8.66, volées 3.2 % des points
+ENTRAINEMENT 525000 pts, 973 s : services 97.3 %, touchées 95.7 %, dans la table 93.4 %, échange 8.78, volées 3.3 % des points
+ENTRAINEMENT 526000 pts, 976 s : services 97.3 %, touchées 95.1 %, dans la table 93.0 %, échange 8.01, volées 3.6 % des points
+ENTRAINEMENT 527000 pts, 978 s : services 97.0 %, touchées 96.0 %, dans la table 93.2 %, échange 8.84, volées 3.2 % des points
+ENTRAINEMENT 528000 pts, 981 s : services 97.4 %, touchées 96.4 %, dans la table 93.2 %, échange 9.20, volées 4.4 % des points
+ENTRAINEMENT 529000 pts, 984 s : services 97.1 %, touchées 96.3 %, dans la table 93.2 %, échange 9.10, volées 4.6 % des points
+ENTRAINEMENT 530000 pts, 987 s : services 95.9 %, touchées 96.3 %, dans la table 93.5 %, échange 9.21, volées 3.7 % des points
+ENTRAINEMENT 531000 pts, 990 s : services 97.4 %, touchées 96.4 %, dans la table 93.5 %, échange 9.54, volées 3.4 % des points
+ENTRAINEMENT 532000 pts, 993 s : services 97.5 %, touchées 96.6 %, dans la table 93.3 %, échange 9.49, volées 3.2 % des points
+ENTRAINEMENT 533000 pts, 995 s : services 97.4 %, touchées 95.8 %, dans la table 93.6 %, échange 9.00, volées 2.2 % des points
+ENTRAINEMENT 534000 pts, 998 s : services 98.0 %, touchées 96.0 %, dans la table 93.0 %, échange 8.85, volées 2.2 % des points
+ENTRAINEMENT 535000 pts, 1001 s : services 97.7 %, touchées 96.1 %, dans la table 93.6 %, échange 9.39, volées 2.6 % des points
+ENTRAINEMENT 536000 pts, 1004 s : services 96.8 %, touchées 95.4 %, dans la table 93.7 %, échange 8.72, volées 2.9 % des points
+ENTRAINEMENT 537000 pts, 1007 s : services 97.1 %, touchées 96.2 %, dans la table 93.4 %, échange 9.27, volées 2.3 % des points
+ENTRAINEMENT 538000 pts, 1009 s : services 97.0 %, touchées 96.2 %, dans la table 93.2 %, échange 9.03, volées 2.3 % des points
+ENTRAINEMENT 539000 pts, 1012 s : services 97.3 %, touchées 96.2 %, dans la table 92.5 %, échange 8.54, volées 2.6 % des points
+ENTRAINEMENT 540000 pts, 1015 s : services 97.0 %, touchées 96.0 %, dans la table 93.2 %, échange 8.86, volées 4.1 % des points
+ENTRAINEMENT 541000 pts, 1018 s : services 96.8 %, touchées 96.0 %, dans la table 93.3 %, échange 8.90, volées 2.3 % des points
+ENTRAINEMENT 542000 pts, 1020 s : services 97.2 %, touchées 95.7 %, dans la table 93.9 %, échange 9.12, volées 3.0 % des points
+ENTRAINEMENT 543000 pts, 1023 s : services 97.8 %, touchées 95.7 %, dans la table 93.6 %, échange 8.96, volées 2.7 % des points
+ENTRAINEMENT 544000 pts, 1026 s : services 97.7 %, touchées 95.6 %, dans la table 93.3 %, échange 8.70, volées 2.7 % des points
+ENTRAINEMENT 545000 pts, 1029 s : services 96.0 %, touchées 96.0 %, dans la table 93.2 %, échange 8.74, volées 2.6 % des points
+ENTRAINEMENT 546000 pts, 1031 s : services 96.5 %, touchées 95.6 %, dans la table 93.5 %, échange 8.71, volées 2.6 % des points
+ENTRAINEMENT 547000 pts, 1034 s : services 96.6 %, touchées 95.6 %, dans la table 93.7 %, échange 8.88, volées 3.2 % des points
+ENTRAINEMENT 548000 pts, 1037 s : services 98.1 %, touchées 95.9 %, dans la table 93.1 %, échange 8.85, volées 2.2 % des points
+ENTRAINEMENT 549000 pts, 1039 s : services 97.3 %, touchées 96.1 %, dans la table 93.3 %, échange 9.06, volées 3.5 % des points
+ENTRAINEMENT 550000 pts, 1042 s : services 97.5 %, touchées 96.0 %, dans la table 93.5 %, échange 9.07, volées 3.3 % des points
+ENTRAINEMENT 551000 pts, 1045 s : services 97.5 %, touchées 96.2 %, dans la table 93.3 %, échange 9.19, volées 2.8 % des points
+ENTRAINEMENT 552000 pts, 1048 s : services 96.8 %, touchées 95.9 %, dans la table 93.0 %, échange 8.57, volées 3.4 % des points
+ENTRAINEMENT 553000 pts, 1051 s : services 96.9 %, touchées 95.8 %, dans la table 93.2 %, échange 8.67, volées 3.1 % des points
+ENTRAINEMENT 554000 pts, 1053 s : services 95.7 %, touchées 95.9 %, dans la table 93.7 %, échange 9.03, volées 3.5 % des points
+ENTRAINEMENT 555000 pts, 1056 s : services 97.3 %, touchées 96.1 %, dans la table 93.4 %, échange 9.13, volées 3.3 % des points
+ENTRAINEMENT 556000 pts, 1059 s : services 97.2 %, touchées 96.5 %, dans la table 93.1 %, échange 9.26, volées 3.4 % des points
+ENTRAINEMENT 557000 pts, 1062 s : services 97.4 %, touchées 96.2 %, dans la table 93.6 %, échange 9.44, volées 3.7 % des points
+ENTRAINEMENT 558000 pts, 1065 s : services 96.9 %, touchées 96.2 %, dans la table 93.6 %, échange 9.36, volées 3.0 % des points
+ENTRAINEMENT 559000 pts, 1068 s : services 97.9 %, touchées 96.2 %, dans la table 93.5 %, échange 9.31, volées 4.6 % des points
+ENTRAINEMENT 560000 pts, 1071 s : services 97.3 %, touchées 96.1 %, dans la table 93.2 %, échange 8.93, volées 2.9 % des points
+ENTRAINEMENT 561000 pts, 1074 s : services 96.9 %, touchées 96.3 %, dans la table 93.2 %, échange 9.12, volées 2.8 % des points
+ENTRAINEMENT 562000 pts, 1077 s : services 96.6 %, touchées 96.3 %, dans la table 93.2 %, échange 9.03, volées 3.1 % des points
+ENTRAINEMENT 563000 pts, 1080 s : services 97.0 %, touchées 96.3 %, dans la table 93.1 %, échange 8.98, volées 4.6 % des points
+ENTRAINEMENT 564000 pts, 1083 s : services 97.3 %, touchées 95.9 %, dans la table 93.1 %, échange 8.77, volées 4.1 % des points
+ENTRAINEMENT 565000 pts, 1085 s : services 96.9 %, touchées 96.2 %, dans la table 93.4 %, échange 9.18, volées 3.7 % des points
+ENTRAINEMENT 566000 pts, 1088 s : services 97.5 %, touchées 96.0 %, dans la table 93.5 %, échange 9.09, volées 3.7 % des points
+ENTRAINEMENT 567000 pts, 1091 s : services 97.8 %, touchées 96.2 %, dans la table 93.1 %, échange 9.06, volées 3.1 % des points
+ENTRAINEMENT 568000 pts, 1094 s : services 97.2 %, touchées 96.2 %, dans la table 93.2 %, échange 9.08, volées 4.0 % des points
+ENTRAINEMENT 569000 pts, 1097 s : services 97.5 %, touchées 96.5 %, dans la table 93.0 %, échange 9.16, volées 2.8 % des points
+ENTRAINEMENT 570000 pts, 1099 s : services 95.9 %, touchées 96.7 %, dans la table 92.7 %, échange 8.89, volées 4.3 % des points
+ENTRAINEMENT 571000 pts, 1103 s : services 97.1 %, touchées 96.4 %, dans la table 93.5 %, échange 9.52, volées 3.5 % des points
+ENTRAINEMENT 572000 pts, 1105 s : services 97.4 %, touchées 96.2 %, dans la table 93.6 %, échange 9.42, volées 3.6 % des points
+ENTRAINEMENT 573000 pts, 1108 s : services 96.0 %, touchées 96.2 %, dans la table 93.4 %, échange 9.04, volées 4.2 % des points
+ENTRAINEMENT 574000 pts, 1111 s : services 97.6 %, touchées 96.3 %, dans la table 93.4 %, échange 9.30, volées 4.1 % des points
+ENTRAINEMENT 575000 pts, 1114 s : services 96.2 %, touchées 96.3 %, dans la table 93.4 %, échange 9.20, volées 3.1 % des points
+ENTRAINEMENT 576000 pts, 1117 s : services 97.3 %, touchées 96.9 %, dans la table 93.3 %, échange 9.82, volées 2.9 % des points
+ENTRAINEMENT 577000 pts, 1121 s : services 97.1 %, touchées 96.3 %, dans la table 93.9 %, échange 9.72, volées 3.3 % des points
+ENTRAINEMENT 578000 pts, 1124 s : services 96.7 %, touchées 96.8 %, dans la table 94.1 %, échange 10.47, volées 4.3 % des points
+ENTRAINEMENT 579000 pts, 1127 s : services 97.5 %, touchées 96.9 %, dans la table 93.7 %, échange 10.25, volées 4.9 % des points
+ENTRAINEMENT 580000 pts, 1130 s : services 97.4 %, touchées 96.6 %, dans la table 94.1 %, échange 10.37, volées 3.6 % des points
+ENTRAINEMENT 581000 pts, 1133 s : services 97.5 %, touchées 96.3 %, dans la table 93.9 %, échange 9.83, volées 4.7 % des points
+ENTRAINEMENT 582000 pts, 1136 s : services 96.4 %, touchées 96.3 %, dans la table 93.8 %, échange 9.53, volées 4.2 % des points
+ENTRAINEMENT 583000 pts, 1139 s : services 97.0 %, touchées 96.1 %, dans la table 94.1 %, échange 9.78, volées 4.1 % des points
+ENTRAINEMENT 584000 pts, 1142 s : services 97.2 %, touchées 96.4 %, dans la table 94.2 %, échange 10.25, volées 3.9 % des points
+ENTRAINEMENT 585000 pts, 1145 s : services 97.8 %, touchées 96.5 %, dans la table 93.7 %, échange 9.90, volées 5.3 % des points
+ENTRAINEMENT 586000 pts, 1148 s : services 96.3 %, touchées 97.0 %, dans la table 93.7 %, échange 10.23, volées 3.9 % des points
+ENTRAINEMENT 587000 pts, 1152 s : services 96.7 %, touchées 96.6 %, dans la table 93.8 %, échange 10.01, volées 4.3 % des points
+ENTRAINEMENT 588000 pts, 1154 s : services 97.8 %, touchées 96.1 %, dans la table 92.9 %, échange 8.76, volées 3.5 % des points
+ENTRAINEMENT 589000 pts, 1157 s : services 97.0 %, touchées 96.1 %, dans la table 93.4 %, échange 9.15, volées 4.0 % des points
+ENTRAINEMENT 590000 pts, 1160 s : services 96.5 %, touchées 96.3 %, dans la table 93.5 %, échange 9.28, volées 5.6 % des points
+ENTRAINEMENT 591000 pts, 1163 s : services 97.4 %, touchées 96.9 %, dans la table 93.5 %, échange 10.10, volées 5.7 % des points
+ENTRAINEMENT 592000 pts, 1166 s : services 96.1 %, touchées 96.7 %, dans la table 94.0 %, échange 10.23, volées 5.1 % des points
+ENTRAINEMENT 593000 pts, 1170 s : services 97.8 %, touchées 96.8 %, dans la table 94.1 %, échange 10.68, volées 3.6 % des points
+ENTRAINEMENT 594000 pts, 1173 s : services 96.8 %, touchées 96.6 %, dans la table 93.7 %, échange 9.91, volées 4.8 % des points
+ENTRAINEMENT 595000 pts, 1176 s : services 97.1 %, touchées 96.8 %, dans la table 94.1 %, échange 10.51, volées 4.7 % des points
+ENTRAINEMENT 596000 pts, 1179 s : services 98.2 %, touchées 96.8 %, dans la table 94.1 %, échange 10.69, volées 4.0 % des points
+ENTRAINEMENT 597000 pts, 1182 s : services 96.8 %, touchées 96.5 %, dans la table 94.0 %, échange 10.14, volées 4.5 % des points
+ENTRAINEMENT 598000 pts, 1185 s : services 96.9 %, touchées 96.9 %, dans la table 93.8 %, échange 10.36, volées 4.3 % des points
+ENTRAINEMENT 599000 pts, 1189 s : services 96.2 %, touchées 96.8 %, dans la table 94.2 %, échange 10.63, volées 2.6 % des points
+ENTRAINEMENT 600000 pts, 1192 s : services 97.2 %, touchées 97.0 %, dans la table 93.7 %, échange 10.37, volées 2.9 % des points
+ENTRAINEMENT_FINI cerveaux/CerveauIAPrudente.txt out/courbe_prudente.csv
+Setting up 1 worker threads for Enlighten.
+Memory Statistics:
+[ALLOC_TEMP_TLS] TLS Allocator
+  StackAllocators : 
+    [ALLOC_TEMP_MAIN]
+      Peak usage frame count: [2.0 MB-4.0 MB]: 1 frames
+      Initial Block Size 4.0 MB
+      Current Block Size 4.0 MB
+      Peak Allocated Bytes 2.7 MB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 4]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.PreloadManager]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 10.9 KB
+      Overflow Count 4
+    [ALLOC_TEMP_Background Job.worker 3]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 11]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 7]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 6]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 12]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 2]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 9]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.worker 0]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 10]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 8]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 15]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 1]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_EnlightenWorker]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.worker 1]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 199 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 13]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 5]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_AssetGarbageCollectorHelper] x 3
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.worker 2]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.worker 14]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.AsyncRead]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 248 B
+      Overflow Count 0
+    [ALLOC_TEMP_BatchDeleteObjects]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+[ALLOC_DEFAULT] Dual Thread Allocator
+  Peak main deferred allocation count 19
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.3 MB
+    [ALLOC_DEFAULT_MAIN]
+      Peak usage frame count: [16.0 MB-32.0 MB]: 1 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 28.4 MB
+      Peak Large allocation bytes 16.0 MB
+    [ALLOC_DEFAULT_THREAD]
+      Peak usage frame count: [0.5 MB-1.0 MB]: 1 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 0.6 MB
+      Peak Large allocation bytes 0 B
+[ALLOC_TEMP_JOB_1_FRAME]
+  Initial Block Size 2.0 MB
+  Used Block Count 0
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_2_FRAMES]
+  Initial Block Size 2.0 MB
+  Used Block Count 0
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_4_FRAMES (JobTemp)]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_ASYNC (Background)]
+  Initial Block Size 1.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_GFX] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.3 MB
+    [ALLOC_GFX_MAIN]
+      Peak usage frame count: [64.0 KB-128.0 KB]: 1 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 65.5 KB
+      Peak Large allocation bytes 0 B
+    [ALLOC_GFX_THREAD]
+      Peak usage frame count: [0-1.0 KB]: 1 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 0
+      Peak Allocated memory 0 B
+      Peak Large allocation bytes 0 B
+[ALLOC_CACHEOBJECTS] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.3 MB
+    [ALLOC_CACHEOBJECTS_MAIN]
+      Peak usage frame count: [8.0 MB-16.0 MB]: 1 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 2
+      Peak Allocated memory 13.3 MB
+      Peak Large allocation bytes 9.2 MB
+    [ALLOC_CACHEOBJECTS_THREAD]
+      Peak usage frame count: [64.0 KB-128.0 KB]: 1 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 1
+      Peak Allocated memory 99.2 KB
+      Peak Large allocation bytes 0 B
+[ALLOC_TYPETREE] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 1.3 MB
+    [ALLOC_TYPETREE_MAIN]
+      Peak usage frame count: [0-1.0 KB]: 1 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 96 B
+      Peak Large allocation bytes 0 B
+    [ALLOC_TYPETREE_THREAD]
+      Peak usage frame count: [0-1.0 KB]: 1 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 0
+      Peak Allocated memory 0 B
+      Peak Large allocation bytes 0 B

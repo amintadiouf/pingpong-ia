@@ -1,0 +1,18 @@
+Match réel dans le jeu (build du 05/12/2026, IA Brute contre IA Attaquante, 1 manche de 11 points,
+fenêtre 1280×720, PC portable ordinaire, 4 cœurs, 05/12/2026) — ligne de matchs.csv,
+plus processeur et mémoire relevés par `ps` toutes les 5 s pendant le match (106 relevés) :
+
+  Vainqueur                  : IA Brute, 11-7 (18 points joués, échange moyen 25,2 frappes, 89 au plus)
+  Images par seconde         : 54 en moyenne
+  Processeur                 : 155 % d'un cœur en moyenne (rendu 3D, son, public et IA compris ;
+                               Unity répartit le travail sur plusieurs fils)
+  Mémoire vive (pic)         : 332 Mo pour tout le jeu
+  Décision IA Brute          : 0,017 ms en moyenne, 16,9 ms au maximum
+  Décision IA Attaquante     : 0,016 ms en moyenne, 10,3 ms au maximum
+  Cerveau d'une IA           : 4 512 Ko (Attaquante), 7 550 Ko (Brute, avec sa mémoire du rebond)
+
+Les décisions des IA prennent quelques centièmes de milliseconde (une lecture
+dans leurs tables apprises), alors qu'une image dure 19 ms : l'IA ne coûte
+presque rien face au rendu 3D. Les maximums sont des pics isolés (premières
+décisions du match, ramasse-miettes) ; au tournoi, sans rendu, la décision
+moyenne est de 0,0015 ms et le maximum de la Brute de 3,1 ms.
