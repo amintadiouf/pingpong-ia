@@ -143,7 +143,9 @@ namespace PingPongIA.EditorTools
                 scenes = new[] { CheminScene },
                 locationPathName = outDir + "/" + executable,
                 target = cible,
-                options = BuildOptions.None
+                // Données compressées (LZ4HC) : aucun fichier du jeu ne dépasse
+                // 100 Mo, la limite de GitHub, donc le jeu construit tient dans le dépôt.
+                options = BuildOptions.CompressWithLz4HC
             };
 
             var report = BuildPipeline.BuildPlayer(opts);

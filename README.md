@@ -24,10 +24,12 @@ Le jeu est déjà construit : **Unity n'est pas nécessaire pour jouer.**
 | **Linux** | Ouvrir un terminal dans le dossier du projet, puis : `./Build/Linux/PingPongIA.x86_64` |
 | **Windows** | Double-cliquer sur `Build\Windows\PingPongIA.exe`. Si Windows SmartScreen bloque le lancement : *Informations complémentaires*, puis *Exécuter quand même*. |
 
-Si le dossier `Build/` n'est pas là (il n'est pas dans le dépôt Git, car il est
-trop gros), le jeu se télécharge dans la page **Releases** du dépôt GitHub :
-décompresser `PingPongIA_Linux.zip` ou `PingPongIA_Windows.zip`, puis lancer
-`./PingPongIA.x86_64` ou `PingPongIA.exe`.
+Le dossier `Build/` est dans le dépôt Git : il suffit de cloner le dépôt (ou
+*Code › Download ZIP*) et de lancer le jeu. Sous Linux, si le fichier a perdu
+son droit d'exécution après un téléchargement en ZIP :
+`chmod +x Build/Linux/PingPongIA.x86_64`. Le jeu est aussi dans la page
+**Releases** du dépôt GitHub : décompresser `PingPongIA_Linux.zip` ou
+`PingPongIA_Windows.zip`, puis lancer `./PingPongIA.x86_64` ou `PingPongIA.exe`.
 
 **Avec Unity** (pour lire ou modifier le code) : installer Unity 2022.3.12f1
 depuis Unity Hub, *Add project from disk*, choisir le dossier
