@@ -73,14 +73,6 @@ namespace PingPongIA
         /// coup dans le journal (DEMO_COUP) avec l'heure, pour les sous-titres.
         /// </summary>
         public static bool essaiDemo;
-        /// <summary>
-        /// Niveau du joueur simulé (options -joueurfort = 1 ou -niveaujoueur 0..1, pour la vidéo) :
-        /// 0 = joueur normal (réaction 0,25 s, jugement ±15-20 cm, frappe ±0,12 s) ;
-        /// 1 = joueur appliqué (réaction 0,12 s, jugement ±4-5 cm, frappe ±0,03 s).
-        /// </summary>
-        public static float niveauJoueur;
-        private static float Niv(float normal, float fort) => Mathf.Lerp(normal, fort, niveauJoueur);
-        private static float ReactionEssai => Niv(0.25f, 0.12f);
         private static readonly Vector2[] DEMO_SERVICES =
             { new Vector2(-0.7f, -0.7f), new Vector2(0f, 1f), new Vector2(0.7f, -0.7f), Vector2.zero };
         private static readonly string[] DEMO_NOMS_SERVICES =
@@ -397,18 +389,18 @@ namespace PingPongIA
                 _essaiImpact = -1f;
                 _essaiRenvoisAvant = _essaiRenvois;
                 _essaiBalles++;
-                _essaiMoment = Niv(0.12f, 0.06f) + Gauss() * Niv(0.12f, 0.03f);   // instant de frappe visé (avant l'impact)
+                _essaiMoment = 0.12f + Gauss() * 0.12f;   // instant de frappe visé (avant l'impact)
             }
             _essaiChrono += dt;
-            if (_essaiChrono < ReactionEssai) return Vector3.zero;   // temps de réaction
+            if (_essaiChrono < 0.25f) return Vector3.zero;   // temps de réaction
 
             // Il réévalue sa cible 4 fois par seconde, avec une erreur de jugement.
             Vector3 point; float temps;
-            if (Mathf.Repeat(_essaiChrono, Niv(0.25f, 0.1f)) < dt &&
+            if (Mathf.Repeat(_essaiChrono, 0.25f) < dt &&
                 SimulateurBalle.PredireInterception(balle.Etat, raquette.cote, Mathf.Abs(_position.x), out point, out temps))
             {
-                _essaiZ = point.z + Gauss() * Niv(0.15f, 0.04f);
-                _essaiX = point.x + Gauss() * Niv(0.20f, 0.05f);
+                _essaiZ = point.z + Gauss() * 0.15f;
+                _essaiX = point.x + Gauss() * 0.20f;
             }
             Vector3 dir = Vector3.zero;
             if (Mathf.Abs(_essaiZ - _position.z) > 0.04f) dir.z = Mathf.Sign(_essaiZ - _position.z);
@@ -430,7 +422,7 @@ namespace PingPongIA
                 }
                 return true;
             }
-            if (!_essaiSuivi || _essaiArme || _essaiChrono < ReactionEssai) return false;
+            if (!_essaiSuivi || _essaiArme || _essaiChrono < 0.25f) return false;
             // Instant prévu de l'impact (gardé même quand la balle a passé la raquette).
             if (vue && temps > 0.02f) _essaiImpact = Time.time + temps;
             if (_essaiImpact < 0f) return false;

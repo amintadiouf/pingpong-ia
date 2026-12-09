@@ -43,12 +43,6 @@ namespace PingPongIA
                     case "-essaifrappe": ControleurJoueur.essaiPlacement = true; break;
                     case "-essaihumain": ControleurJoueur.essaiHumain = true; break;
                     case "-essaidemo": ControleurJoueur.essaiHumain = true; ControleurJoueur.essaiDemo = true; break;
-                    case "-joueurfort": ControleurJoueur.niveauJoueur = 1f; break;
-                    case "-niveaujoueur":
-                        if (float.TryParse(suivant, System.Globalization.NumberStyles.Float,
-                                           System.Globalization.CultureInfo.InvariantCulture, out float niv))
-                            ControleurJoueur.niveauJoueur = Mathf.Clamp01(niv);
-                        break;
                     case "-essaishow": InterfaceJeu.essaiShow = true; break;
                 }
                 if (_argumentsLus) continue;
